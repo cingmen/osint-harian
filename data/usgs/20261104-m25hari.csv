@@ -1,0 +1,31 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-11-03T15:37:51.082Z,-0.2295,123.1532,136.685,4.8,mb,126,35,5.842,0.86,us,us7000tva7,2026-11-03T16:54:31.040Z,"85 km S of Gorontalo, Indonesia",earthquake,7.33,4.983,0.052,117,reviewed,us,us
+2026-11-03T13:34:06.139Z,-58.8399,-26.4744,143.595,4.9,mb,43,91,7.17,0.48,us,us7000tv5i,2026-11-03T13:52:00.040Z,"South Sandwich Islands region",earthquake,7.14,7.813,0.084,45,reviewed,us,us
+2026-11-03T12:37:46.305Z,59.543,-152.817,98.3,2.6,ml,94,84,0.2,0.7,ak,aka2026vudyyh,2026-11-03T12:41:01.558Z,"54 km WNW of Nanwalek, Alaska",earthquake,3.3,1.9388,0.2,45,automatic,ak,ak
+2026-11-03T12:15:23.436Z,61.394,-151.208,70.1,2.5,ml,58,38,0.3,0.7,ak,aka2026vudflk,2026-11-03T12:21:22.842Z,"28 km NNW of Beluga, Alaska",earthquake,2.8,2.7409,0.2,38,automatic,ak,ak
+2026-11-03T11:03:47.340Z,34.3254,26.5713,45.662,4.9,mb,120,48,1.312,0.72,us,us7000tv51,2026-11-03T12:01:27.040Z,"101 km SSE of Palekastro, Greece",earthquake,3.87,7.046,0.048,135,reviewed,us,us
+2026-11-03T09:13:14.972Z,3.7386,-75.7198,10,5.4,mww,79,108,1.776,1.29,us,us7000tv4i,2026-11-03T16:21:19.934Z,"24 km NNW of Rioblanco, Colombia",earthquake,7.43,1.873,0.055,32,reviewed,us,us
+2026-11-03T08:31:06.885Z,61.631,-150.521,51.8,2.5,ml,66,55,0.5,0.8,ak,aka2026vtvtat,2026-11-03T08:34:32.571Z,"9 km N of Susitna, Alaska",earthquake,2.2,4.1157,0.2,38,automatic,ak,ak
+2026-11-03T05:40:18.064Z,35.6591,140.648,52.267,4.8,mwr,83,124,2.163,1.1,us,us7000tv3q,2026-11-03T09:41:36.040Z,"6 km S of Asahi, Japan",earthquake,9.32,5.748,0.089,12,reviewed,us,us
+2026-11-03T05:23:44.068Z,23.6023,94.7089,116.353,4.5,mb,70,60,2.393,0.56,us,us7000tv3l,2026-11-03T09:51:31.040Z,"31 km E of Mawlaik, Burma (Myanmar)",earthquake,10.16,7.222,0.074,53,reviewed,us,us
+2026-11-03T04:04:13.370Z,18.137166666667,-67.236166666667,98.37,2.84,md,12,220,0.1208,0.11,pr,pr71538378,2026-11-03T04:27:09.180Z,"8 km NW of Puerto Real, Puerto Rico",earthquake,0.84,0.55,0.098720756592665,6,reviewed,pr,pr
+2026-11-03T03:34:01.000Z,18.688833333333,-66.443166666667,32.53,2.54,md,12,247,0.226,0.1,pr,pr71538373,2026-11-03T04:15:34.560Z,"25 km N of Tierras Nuevas Poniente, Puerto Rico",earthquake,0.56,0.94,0.045628687749573,6,reviewed,pr,pr
+2026-11-03T03:13:12.330Z,53.0409,159.7384,75.58,4.7,mb,68,127,1.232,0.68,us,us7000tv2p,2026-11-03T04:26:00.040Z,"74 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.2,6.729,0.055,99,reviewed,us,us
+2026-11-03T03:02:49.290Z,32.404333333333,-115.16483333333,20.3,3.28,ml,41,59,0.0643,0.32,ci,ci41571744,2026-11-03T15:17:25.132Z,"6 km NNE of Delta, B.C., MX",earthquake,0.4,0.86,0.20977641092061,47,reviewed,ci,ci
+2026-11-03T03:02:49.289Z,32.4423,-115.1762,10,3.1,ml,58,39,0.057,1.23,us,us7000tv2m,2026-11-03T15:16:46.330Z,"3 km NNE of Ejido Nuevo León, Mexico",earthquake,1.39,1.898,0.04,84,reviewed,us,us
+2026-11-03T02:41:55.440Z,60.71,-151.509,78.9,2.8,ml,80,38,0.1,0.7,ak,aka2026vtkchh,2026-11-03T03:49:48.040Z,"12 km W of Nikiski, Alaska",earthquake,2.3,2.0908,0.2,45,automatic,ak,ak
+2026-11-03T01:41:27.095Z,-19.1084,-69.307,106.613,4.3,mb,28,92,0.567,1.44,us,us7000tv27,2026-11-03T02:02:09.040Z,"25 km NNE of Camiña, Chile",earthquake,4.6,7.741,0.138,15,reviewed,us,us
+2026-11-03T01:33:01.090Z,32.417166666667,-115.1665,19.49,2.75,ml,46,57,0.05758,0.34,ci,ci41571712,2026-11-03T03:00:00.080Z,"7 km NNE of Delta, B.C., MX",earthquake,0.37,0.66,0.17993768374963,67,reviewed,ci,ci
+2026-11-03T00:34:06.503Z,56.3,-157.566,47.6,3,ml,26,187,0.5,0.6,ak,aka2026vtfvls,2026-11-03T00:55:43.040Z,"51 km E of Chignik, Alaska",earthquake,8.9,8.6429,0.2,14,automatic,ak,ak
+2026-11-03T00:27:57.237Z,56.872,-155.591,25.3,3.4,ml,57,136,0.8,0.7,ak,aka2026vtfqar,2026-11-03T00:46:15.040Z,"86 km W of Akhiok, Alaska",earthquake,3.7,4.0301,0.2,40,automatic,ak,ak
+2026-11-03T00:27:08.645Z,32.2919,93.5624,10,4.2,mb,44,97,9.16,0.64,us,us7000tv1v,2026-11-03T01:08:59.040Z,"168 km ENE of Nagqu, China",earthquake,8.37,1.937,0.093,32,reviewed,us,us
+2026-11-02T23:35:13.864Z,-39.5581,176.0449,62.335,4.1,mwr,32,84,0.504,0.62,us,us7000tv1e,2026-11-03T00:08:21.040Z,"63 km W of Flaxmere, New Zealand",earthquake,3.54,6.312,0.073,18,reviewed,us,us
+2026-11-02T23:26:35.950Z,38.514,-112.91366666667,3.37,2.58,ml,30,48,0.01292,0.11,uu,uu80162486,2026-11-03T00:32:01.514Z,"15 km NNE of Milford, Utah",earthquake,0.23,0.36,0.17633462117161,14,reviewed,uu,uu
+2026-11-02T23:12:52.619Z,62.01,-149.459,0.1,2.5,ml,59,42,0.3,0.9,ak,aka2026vtdcvd,2026-11-02T23:15:26.257Z,"26 km SE of Susitna North, Alaska",earthquake,2.1,1.7429,0.1,32,automatic,ak,ak
+2026-11-02T22:14:59.633Z,64.966,-150.842,16.4,2.6,ml,15,137,0.5,0.5,ak,aka2026vtbewf,2026-11-02T22:16:12.278Z,"10 km WSW of Manley Hot Springs, Alaska",earthquake,6.5,5.2734,0.2,6,automatic,ak,ak
+2026-11-02T21:10:29.183Z,50.7109,-129.9302,10,4.2,mb,13,192,1.146,0.74,us,us7000tv08,2026-11-02T23:16:09.714Z,"201 km W of Port McNeill, Canada",earthquake,7.47,1.829,0.152,12,reviewed,us,us
+2026-11-02T21:02:08.810Z,38.903999328613,-122.5179977417,7.1199998855591,2.79,md,52,91,0.05424,0.18,nc,nc75461677,2026-11-02T22:17:28.782Z,"8 km E of Lower Lake, CA",earthquake,0.35,0.5,0.12,57,automatic,nc,nc
+2026-11-02T20:54:25.928Z,-13.8072,165.3938,10,4.6,mb,29,114,6.789,0.81,us,us7000tv03,2026-11-02T21:11:25.040Z,"226 km NW of Port-Olry, Vanuatu",earthquake,13.44,1.905,0.112,24,reviewed,us,us
+2026-11-02T20:34:16.470Z,38.920665740967,-122.52166748047,0.93000000715256,2.51,md,15,198,0.07077,0.09,nc,nc75461642,2026-11-02T20:57:20.230Z,"8 km E of Lower Lake, CA",earthquake,0.56,2.3499999,0.09,24,automatic,nc,nc
+2026-11-02T19:59:04.529Z,13.795,146.6114,10,4.5,mb,64,91,1.636,0.61,us,us7000tuzd,2026-11-02T20:18:25.040Z,"168 km SE of San Jose Village, Northern Mariana Islands",earthquake,8.42,1.888,0.075,52,reviewed,us,us
+2026-11-02T19:40:23.363Z,60.178,-152.572,111.8,2.7,ml,81,88,0.2,0.7,ak,aka2026vswaye,2026-11-02T19:44:33.578Z,"52 km WNW of Ninilchik, Alaska",earthquake,3.1,2.0404,0.4,52,automatic,ak,ak
