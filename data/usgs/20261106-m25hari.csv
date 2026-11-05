@@ -1,0 +1,29 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-11-05T13:37:07.100Z,18.242833333333,-66.424666666667,35.08,2.78,md,21,59,0.09564,0.19,pr,pr71538523,2026-11-05T14:01:07.110Z,"3 km WNW of Orocovis, Puerto Rico",earthquake,0.51,0.74,0.16963578640962,14,reviewed,pr,pr
+2026-11-05T10:31:13.330Z,35.6135,-98.04516667,6.63,2.75,ml,95,37,0,0.15,ok,ok2026vrnt,2026-11-05T13:00:54.383Z,"6 km ENE of Calumet, Oklahoma",earthquake,,0.2,0.29,38,reviewed,ok,ok
+2026-11-05T10:09:33.723Z,49.2594,147.7534,554.419,4.8,mb,96,55,4.06,0.67,us,us7000tw7b,2026-11-05T10:24:31.040Z,"Sea of Okhotsk",earthquake,10.5,7.92,0.026,461,reviewed,us,us
+2026-11-05T09:34:42.805Z,56.589,-154.938,51.9,2.6,ml,34,186,0.4,0.7,ak,aka2026vxpxjd,2026-11-05T09:36:51.711Z,"61 km SW of Akhiok, Alaska",earthquake,8,7.4296,0.1,20,automatic,ak,ak
+2026-11-05T09:22:32.714Z,-3.4641,32.149,10,5.1,mb,46,62,5.602,0.64,us,us7000tw76,2026-11-05T15:16:32.597Z,"19 km NNW of Masumbwe, Tanzania",earthquake,10.46,1.871,0.073,60,reviewed,us,us
+2026-11-05T09:01:39.670Z,39.493999481201,-122.95133209228,9.5900001525879,2.46,md,20,59,0.02192,0.12,nc,nc75462707,2026-11-05T10:37:24.311Z,"10 km N of Lake Pillsbury, CA",earthquake,0.32,0.74000001,0.19,14,automatic,nc,nc
+2026-11-05T04:56:02.670Z,40.407333333333,-125.58533333333,10,4.96,mw,134,246,0.9487,0.37,nc,nc75462637,2026-11-05T16:55:59.908Z,"111 km W of Petrolia, CA",earthquake,1.29,31.61,,39,reviewed,nc,nc
+2026-11-05T04:38:13.455Z,53.733,-157.175,20,3.5,ml,29,253,2.3,1.3,ak,aka2026vxgahe,2026-11-05T16:27:09.578Z,"273 km SSE of Perryville, Alaska",earthquake,6.6,0,0.1,18,reviewed,ak,ak
+2026-11-05T04:20:56.986Z,60.303,-150.78,64.5,3.1,ml,144,72,0.3,0.7,ak,aka2026vxflhk,2026-11-05T04:54:58.040Z,"22 km S of Funny River, Alaska",earthquake,1.8,2.2401,0.1,98,automatic,ak,ak
+2026-11-05T03:43:29.333Z,60.295,-150.831,63.9,2.5,ml,79,91,0.5,0.7,ak,aka2026vxeeuz,2026-11-05T03:46:16.230Z,"23 km S of Funny River, Alaska",earthquake,2.3,3.0452,0.1,41,automatic,ak,ak
+2026-11-05T01:07:21.220Z,60.165,-152.577,106.4,2.6,ml,80,61,0.2,0.6,ak,aka2026vwyznm,2026-11-05T16:12:33.546Z,"52 km WNW of Ninilchik, Alaska",earthquake,3.1,1.7461,0.3,53,reviewed,ak,ak
+2026-11-05T00:49:15.589Z,32.5065,94.1224,10,4.1,mb,25,106,8.64,0.77,us,us7000tw53,2026-11-05T01:03:27.040Z,"226 km ENE of Nagqu, China",earthquake,13.14,1.965,0.117,20,reviewed,us,us
+2026-11-05T00:23:17.796Z,38.0156,30.0682,10,4.1,mb,31,58,1.271,1.18,us,us7000tw4z,2026-11-05T06:39:34.713Z,"10 km WSW of Dinar, Turkey",earthquake,4.79,1.933,0.174,9,reviewed,us,us
+2026-11-04T23:55:50.740Z,19.454333333333,-66.905333333333,26.44,3.23,md,13,313,0.9682,0.16,pr,pr71538513,2026-11-05T02:17:36.290Z,"106 km N of Isabela, Puerto Rico",earthquake,0.81,12.43,0.063697734290896,7,reviewed,pr,pr
+2026-11-04T21:59:55.690Z,19.395333333333,-155.62133333333,-2.1,3.12,ml,52,48,0.05806,0.2,hv,hv75068576,2026-11-05T00:55:27.040Z,"26 km NW of Pāhala, Hawaii",earthquake,0.3,0.2,0.12586977086322,44,reviewed,hv,hv
+2026-11-04T21:32:02.343Z,60.116,-153.379,154.7,2.7,ml,94,68,0.2,0.8,ak,aka2026vwruvq,2026-11-05T00:48:28.040Z,"52 km E of Port Alsworth, Alaska",earthquake,3.8,2.0109,0.3,53,automatic,ak,ak
+2026-11-04T21:24:24.646Z,-25.2286,179.8797,502.294,4.6,mb,54,89,4.451,0.66,us,us7000tw43,2026-11-05T00:33:58.040Z,"south of the Fiji Islands",earthquake,12.33,7.171,0.051,113,reviewed,us,us
+2026-11-04T20:06:06.968Z,-1.4064,88.0827,10,4.5,mb,63,64,11.338,0.65,us,us7000tw3n,2026-11-05T16:31:05.040Z,"South Indian Ocean",earthquake,9.68,1.862,0.073,56,reviewed,us,us
+2026-11-04T19:55:26.313Z,12.6311,-87.1544,159.022,4.5,mb,73,144,1.411,0.68,us,us7000tw3k,2026-11-04T20:26:42.040Z,"2 km W of Chinandega, Nicaragua",earthquake,9.93,9.645,0.06,83,reviewed,us,us
+2026-11-04T19:53:34.570Z,56.625,-154.798,1.3,2.5,ml,15,177,0.3,0.7,ak,aka2026vwonln,2026-11-04T19:55:05.703Z,"52 km SW of Akhiok, Alaska",earthquake,15.3,6.8004,0.1,7,automatic,ak,ak
+2026-11-04T19:45:09.512Z,60.362,-152.465,100.9,2.7,ml,85,51,0.2,0.6,ak,aka2026vwogbw,2026-11-04T19:49:25.719Z,"56 km NW of Ninilchik, Alaska",earthquake,3.2,2.1809,0.4,55,automatic,ak,ak
+2026-11-04T19:39:02.999Z,60.068,-147.74,29.4,2.6,ml,38,117,0.2,0.9,ak,aka2026vwoaud,2026-11-04T19:43:26.619Z,"15 km E of Chenega, Alaska",earthquake,3.9,2.3166,0.2,28,automatic,ak,ak
+2026-11-04T19:22:20.560Z,51.5984,-176.6581,74.504,4.2,mb,121,140,0.285,0.75,us,us7000tw4w,2026-11-05T16:15:59.040Z,"30 km S of Adak, Alaska",earthquake,5.69,4.543,0.06,76,reviewed,us,us
+2026-11-04T19:15:13.940Z,35.956666666667,-117.3935,2.49,2.69,ml,50,33,0.1109,0.15,ci,ci41358359,2026-11-05T15:58:38.040Z,"21 km N of Searles Valley, CA",earthquake,0.12,0.37,0.10247174476392,24,reviewed,ci,ci
+2026-11-04T18:59:30.920Z,35.958,-117.3925,2.64,3.12,ml,44,33,0.111,0.15,ci,ci41358343,2026-11-04T23:14:41.040Z,"21 km N of Searles Valley, CA",earthquake,0.14,0.7,0.14361679335713,157,reviewed,ci,ci
+2026-11-04T18:54:49.398Z,36.446,70.7177,199.264,4.2,mb,41,87,2.32,0.86,us,us7000tw2x,2026-11-04T22:59:59.040Z,"47 km SSW of Jurm, Afghanistan",earthquake,7.34,7.768,0.092,36,reviewed,us,us
+2026-11-04T17:28:36.393Z,63.368,-151.802,1,2.5,ml,31,38,0.1,0.9,ak,aka2026vwjrrv,2026-11-04T17:30:11.212Z,"19 km SSW of Denali National Park, Alaska",earthquake,2.5,2.2599,0.2,6,automatic,ak,ak
+2026-11-04T17:09:51.240Z,19.4948,-68.0753,10,3.49,md,8,225,1.1315,0.49,pr,pr2026308002,2026-11-04T22:40:43.040Z,"106 km NNE of Punta Cana, Dominican Republic",earthquake,5.3,5.14,0.07,6,reviewed,pr,pr
