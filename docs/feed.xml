@@ -7,301 +7,301 @@
   <item>
     <title>GAGAL : BMKG Gempa Terkini — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261110-0</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261111-0</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Dirasakan — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261110-1</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261111-1</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
+  </item>
+  <item>
+    <title>PERUBAHAN : CISA KEV (kerentanan aktif) — CVE baru masuk KEV: CVE-2026-123218</title>
+    <link>https://cingmen.github.io/osint-harian#log</link>
+    <guid isPermaLink="false">20261111-2</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
+  </item>
+  <item>
+    <title>PERUBAHAN : CISA Advisories — baris 112802 → 112896 (+94)</title>
+    <link>https://cingmen.github.io/osint-harian#log</link>
+    <guid isPermaLink="false">20261111-3</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
+  </item>
+  <item>
+    <title>PERUBAHAN : NVD CVE 24 jam — baris 0 → 0 (+0)</title>
+    <link>https://cingmen.github.io/osint-harian#log</link>
+    <guid isPermaLink="false">20261111-4</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
+  </item>
+  <item>
+    <title>PERUBAHAN : USGS Gempa M2.5+ 24 jam — kejadian: 42 · magnitudo tertinggi: 5.6</title>
+    <link>https://cingmen.github.io/osint-harian#log</link>
+    <guid isPermaLink="false">20261111-5</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
+  </item>
+  <item>
+    <title>PERUBAHAN : NWS Peringatan Aktif (AS) — baris 38849 → 31466 (-7383)</title>
+    <link>https://cingmen.github.io/osint-harian#log</link>
+    <guid isPermaLink="false">20261111-6</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
+  </item>
+  <item>
+    <title>PERUBAHAN : GitHub DMCA Commit 24 jam — baris 0 → 0 (+0)</title>
+    <link>https://cingmen.github.io/osint-harian#log</link>
+    <guid isPermaLink="false">20261111-7</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
+  </item>
+  <item>
+    <title>GAGAL : BMKG Gempa Terkini — SSL/TLS gagal (HTTP 000, exit 35)</title>
+    <link>https://cingmen.github.io/osint-harian#log</link>
+    <guid isPermaLink="false">20261110-8</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
+  </item>
+  <item>
+    <title>GAGAL : BMKG Gempa Dirasakan — SSL/TLS gagal (HTTP 000, exit 35)</title>
+    <link>https://cingmen.github.io/osint-harian#log</link>
+    <guid isPermaLink="false">20261110-9</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA KEV (kerentanan aktif) — CVE baru masuk KEV: CVE-2026-102895,CVE-2026-116779,CVE-2026-123158</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261110-2</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261110-10</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA Advisories — baris 112802 → 112802 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261110-3</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261110-11</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NVD CVE 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261110-4</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261110-12</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : USGS Gempa M2.5+ 24 jam — kejadian: 45 · magnitudo tertinggi: 6.4</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261110-5</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261110-13</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NWS Peringatan Aktif (AS) — baris 31720 → 38849 (+7129)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261110-6</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261110-14</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : GitHub DMCA Commit 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261110-7</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261110-15</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Terkini — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261108-8</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261108-16</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Dirasakan — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261108-9</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261108-17</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA KEV (kerentanan aktif) — CVE baru masuk KEV: CVE-2026-19868</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261108-10</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261108-18</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA Advisories — baris 11788 → 112802 (+101014)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261108-11</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261108-19</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NVD CVE 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261108-12</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261108-20</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : USGS Gempa M2.5+ 24 jam — kejadian: 35 · magnitudo tertinggi: 5.5</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261108-13</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261108-21</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NWS Peringatan Aktif (AS) — baris 40813 → 31720 (-9093)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261108-14</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261108-22</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : GitHub DMCA Commit 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261108-15</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261108-23</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Terkini — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261107-16</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261107-24</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Dirasakan — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261107-17</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261107-25</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA KEV (kerentanan aktif) — tidak ada CVE baru di KEV (jumlah tetap 1804)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261107-18</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261107-26</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA Advisories — baris 115894 → 11788 (-104106)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261107-19</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261107-27</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NVD CVE 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261107-20</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261107-28</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : USGS Gempa M2.5+ 24 jam — kejadian: 28 · magnitudo tertinggi: 6.1</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261107-21</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261107-29</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NWS Peringatan Aktif (AS) — baris 42088 → 40813 (-1275)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261107-22</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261107-30</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : GitHub DMCA Commit 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261107-23</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261107-31</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Terkini — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261106-24</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261106-32</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Dirasakan — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261106-25</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261106-33</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA KEV (kerentanan aktif) — CVE baru masuk KEV: CVE-2024-27834</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261106-26</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261106-34</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : CISA Advisories — HTTP 403 (diblokir / User-Agent ditolak) (HTTP 403, exit 22)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261106-27</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261106-35</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NVD CVE 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261106-28</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261106-36</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : USGS Gempa M2.5+ 24 jam — kejadian: 28 · magnitudo tertinggi: 5.1</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261106-29</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261106-37</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NWS Peringatan Aktif (AS) — baris 30185 → 42088 (+11903)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261106-30</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261106-38</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : GitHub DMCA Commit 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261106-31</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261106-39</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Terkini — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-32</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-40</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Dirasakan — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-33</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-41</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA KEV (kerentanan aktif) — CVE baru masuk KEV: CVE-2026-119977</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-34</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-42</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : CISA Advisories — baris 117265 → 115894 (-1371)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-35</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-43</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NVD CVE 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-36</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-44</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : USGS Gempa M2.5+ 24 jam — kejadian: 38 · magnitudo tertinggi: 5.2</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-37</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-45</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : NWS Peringatan Aktif (AS) — baris 35971 → 30185 (-5786)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-38</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-46</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>PERUBAHAN : GitHub DMCA Commit 24 jam — baris 0 → 0 (+0)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-39</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-47</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>WATCH : sanction — Rwanda's army team removed from Africa league after US sanctions, NBA says</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261105-40</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261105-48</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
   <item>
     <title>GAGAL : BMKG Gempa Terkini — SSL/TLS gagal (HTTP 000, exit 35)</title>
     <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261104-41</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
-  </item>
-  <item>
-    <title>GAGAL : BMKG Gempa Dirasakan — SSL/TLS gagal (HTTP 000, exit 35)</title>
-    <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261104-42</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
-  </item>
-  <item>
-    <title>PERUBAHAN : CISA KEV (kerentanan aktif) — tidak ada CVE baru di KEV (jumlah tetap 1802)</title>
-    <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261104-43</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
-  </item>
-  <item>
-    <title>PERUBAHAN : CISA Advisories — baris 117265 → 117265 (+0)</title>
-    <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261104-44</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
-  </item>
-  <item>
-    <title>PERUBAHAN : NVD CVE 24 jam — baris 0 → 0 (+0)</title>
-    <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261104-45</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
-  </item>
-  <item>
-    <title>PERUBAHAN : USGS Gempa M2.5+ 24 jam — kejadian: 30 · magnitudo tertinggi: 5.4</title>
-    <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261104-46</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
-  </item>
-  <item>
-    <title>PERUBAHAN : NWS Peringatan Aktif (AS) — baris 43373 → 35971 (-7402)</title>
-    <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261104-47</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
-  </item>
-  <item>
-    <title>PERUBAHAN : GitHub DMCA Commit 24 jam — baris 0 → 0 (+0)</title>
-    <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261104-48</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
-  </item>
-  <item>
-    <title>GAGAL : BMKG Gempa Terkini — SSL/TLS gagal (HTTP 000, exit 35)</title>
-    <link>https://cingmen.github.io/osint-harian#log</link>
-    <guid isPermaLink="false">20261103-49</guid>
-    <pubDate>Tue, 10 Nov 2026 00:04:16 +0700</pubDate>
+    <guid isPermaLink="false">20261104-49</guid>
+    <pubDate>Wed, 11 Nov 2026 00:04:26 +0700</pubDate>
   </item>
 </channel></rss>
