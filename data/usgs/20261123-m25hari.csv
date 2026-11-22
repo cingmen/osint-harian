@@ -1,0 +1,31 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-11-22T16:11:00.178Z,59.508,-155.452,0.5,2.6,ml,42,155,0.2,0.8,ak,aka2026xdnmqb,2026-11-22T16:12:24.126Z,"32 km NE of Igiugig, Alaska",earthquake,3.5,2.2293,0.1,13,automatic,ak,ak
+2026-11-22T16:00:29.603Z,31.67,-104.182,6.6125,2.9,ml,37,61,0.1,0.2,tx,tx2026wzuvop,2026-11-22T16:15:03.181Z,"53 km NW of Toyah, Texas",earthquake,0.57883551378681,0.79830863652598,0.1,28,reviewed,tx,tx
+2026-11-22T15:25:21.490Z,60.003,-152.657,100.5,3.6,ml,190,69,0.1,0.9,ak,aka2026xdlzci,2026-11-22T15:32:32.040Z,"52 km W of Happy Valley, Alaska",earthquake,2.2,1.2283,0.2,124,automatic,ak,ak
+2026-11-22T15:04:19.510Z,36.012666666667,-89.507,6.43,3.07,md,60,72,,0.17,nm,nm60629086,2026-11-22T16:48:48.579Z,"11 km WSW of Dyersburg, Tennessee",earthquake,0.27,0.62,0.14447114005834,53,reviewed,nm,nm
+2026-11-22T12:06:47.280Z,19.043833333333,-65.317,16.6,3.07,md,18,238,0.7332,0.27,pr,pr71539733,2026-11-22T13:31:00.040Z,"82 km N of Culebra, Puerto Rico",earthquake,1.57,3.38,0.13464374088689,9,reviewed,pr,pr
+2026-11-22T10:46:07.004Z,-24.3316,-176.3814,82.906,4.9,mb,45,123,8.364,0.69,us,us6000ucs1,2026-11-22T11:46:54.040Z,"south of the Fiji Islands",earthquake,13.72,6.563,0.083,45,reviewed,us,us
+2026-11-22T09:18:17.540Z,59.166,-145.661,35.9,2.9,ml,78,170,0.4,0.8,ak,aka2026xczstl,2026-11-22T10:34:34.040Z,"153 km S of Cordova, Alaska",earthquake,5.5,8.3879,0.2,49,automatic,ak,ak
+2026-11-22T09:08:28.009Z,43.4743,87.9381,10,5.1,mb,57,76,4.535,0.81,us,us6000ucrp,2026-11-22T09:23:23.040Z,"45 km SE of Ürümqi, China",earthquake,9.57,1.875,0.045,158,reviewed,us,us
+2026-11-22T07:54:40.056Z,3.0314,126.3861,43.705,5.4,mb,68,77,4.091,1.07,us,us6000ucrb,2026-11-22T09:59:32.277Z,"224 km NE of Bitung, Indonesia",earthquake,10.77,6.748,0.05,134,reviewed,us,us
+2026-11-22T07:21:25.995Z,59.182,-145.684,38.2,3.2,ml,94,143,0.4,1.1,ak,aka2026xcvvkr,2026-11-22T08:23:14.040Z,"151 km S of Cordova, Alaska",earthquake,3.9,9.3295,0.2,66,automatic,ak,ak
+2026-11-22T07:12:49.426Z,10.758,-70.2291,10,4.4,mb,24,86,1.29,0.88,us,us6000ucr4,2026-11-22T15:32:06.284Z,"57 km ESE of Dabajuro, Venezuela",earthquake,5.18,1.912,0.124,19,reviewed,us,us
+2026-11-22T07:06:58.521Z,4.56,127.5165,5.573,4.9,mb,41,136,3.151,1.04,us,us6000ucr3,2026-11-22T07:25:26.040Z,"246 km ESE of Sarangani, Philippines",earthquake,14.09,4.93,0.096,34,reviewed,us,us
+2026-11-22T05:51:58.624Z,-10.7957,-75.9635,108.134,5,mww,63,87,1.465,0.62,us,us6000ucqu,2026-11-22T16:04:24.922Z,"15 km NNE of Carhuamayo, Peru",earthquake,11.21,7.774,0.103,9,reviewed,us,us
+2026-11-22T05:41:09.161Z,32.5266,-104.6332,8.687,2.8,ml,31,82,0.08,0.64,us,us6000ucqt,2026-11-22T06:37:25.040Z,"32 km SSE of Hope, New Mexico",earthquake,1.52,6.536,0.06,36,reviewed,us,us
+2026-11-22T05:19:03.676Z,60.366,-150.897,51.2,2.6,ml,80,69,0.4,0.8,ak,aka2026xcrtkj,2026-11-22T07:11:01.040Z,"16 km SSE of Soldotna, Alaska",earthquake,2.3,4.1747,0.1,41,automatic,ak,ak
+2026-11-22T05:09:56.350Z,-7.8618,-74.5078,150.169,4.3,mb,26,110,4.701,0.68,us,us6000ucqn,2026-11-22T07:07:26.040Z,"57 km N of Pucallpa, Peru",earthquake,13.53,9.613,0.102,27,reviewed,us,us
+2026-11-22T04:33:59.407Z,58.374,-154.25,98.4,2.5,ml,32,115,0.2,0.4,ak,aka2026xcqggs,2026-11-22T06:09:33.040Z,"86 km WNW of Aleneva, Alaska",earthquake,6.4,3.152,0.4,23,automatic,ak,ak
+2026-11-22T03:54:13.821Z,51.091,-179.172,16.3,3.6,ml,36,219,0.5,0.9,ak,aka2026xcoxth,2026-11-22T07:40:21.991Z,"196 km WSW of Adak, Alaska",earthquake,5.5,2.9428,0.1,27,reviewed,ak,ak
+2026-11-22T02:21:15.450Z,19.927333831787,-155.59700012207,21.25,2.48,md,36,120,0.1797,0.159999996,hv,hv75074437,2026-11-22T06:06:55.040Z,"13 km SE of Waimea, Hawaii",earthquake,0.41,1.22000003,0.077193851079679,8,automatic,hv,hv
+2026-11-22T00:20:10.581Z,58.238,-154.097,77.4,2.9,ml,107,52,0.3,0.6,ak,aka2026xchufl,2026-11-22T03:11:26.040Z,"72 km WNW of Aleneva, Alaska",earthquake,3.3,2.5946,0.2,60,automatic,ak,ak
+2026-11-21T23:16:05.571Z,-2.442,140.1129,31.078,4.6,mb,39,60,7.262,0.47,us,us6000ucpj,2026-11-22T02:20:34.983Z,"60 km WNW of Abepura, Indonesia",earthquake,12.98,5.642,0.095,33,reviewed,us,us
+2026-11-21T23:09:46.835Z,-23.879,179.99,542.33,4.3,mb,19,138,6.367,0.63,us,us6000ucpi,2026-11-22T00:51:48.040Z,"south of the Fiji Islands",earthquake,16.41,9.07,0.161,11,reviewed,us,us
+2026-11-21T21:46:31.560Z,33.15517,-115.63217,3.11,2.59,ml,58,41,0.02621,0.23,ci,ci41364663,2026-11-21T21:50:05.953Z,"11 km WNW of Calipatria, CA",earthquake,0.18,0.32,0.21,27,automatic,ci,ci
+2026-11-21T20:21:38.630Z,36.598834991455,-121.23383331299,6.4899997711182,2.89,md,68,41,0.04746,0.25,nc,nc75469982,2026-11-21T22:59:12.040Z,"11 km NW of Pinnacles, CA",earthquake,0.29,1,0.11,82,automatic,nc,nc
+2026-11-21T19:52:26.507Z,-0.9875,100.7174,147.806,4.2,mb,33,127,4.175,0.51,us,us6000ucnl,2026-11-21T23:10:42.040Z,"21 km SSE of Solok, Indonesia",earthquake,12.1,7.721,0.1,28,reviewed,us,us
+2026-11-21T19:44:34.265Z,51.15,-179.173,16.8,4,ml,33,215,0.5,0.7,ak,aka2026xbypfs,2026-11-21T23:09:29.190Z,"193 km WSW of Adak, Alaska",earthquake,5.2,2.5299,0.2,25,reviewed,ak,ak
+2026-11-21T19:03:04.170Z,-23.0294,-66.519,209.784,4.9,mb,76,57,1.532,1.03,us,us6000ucni,2026-11-21T19:21:42.040Z,"88 km WNW of El Aguilar, Argentina",earthquake,7.88,6.71,0.028,401,reviewed,us,us
+2026-11-21T17:41:02.389Z,-21.2842,-68.3927,124.788,4.3,mb,35,73,0.94,1.22,us,us6000ucn9,2026-11-21T19:57:10.040Z,"15 km WSW of Ollagüe, Chile",earthquake,5.47,6.908,0.129,18,reviewed,us,us
+2026-11-21T17:30:44.504Z,34.4089,140.131,65.465,4.6,mb,52,108,2.575,0.67,us,us6000ucn8,2026-11-21T18:00:30.040Z,"68 km SSE of Tateyama, Japan",earthquake,9.38,7.258,0.093,40,reviewed,us,us
+2026-11-21T17:14:21.477Z,8.0091,-80.988,10,4.5,mb,12,143,1.618,0.91,us,us6000ucn2,2026-11-21T19:45:16.040Z,"0 km SSW of La Colorada, Panama",earthquake,7.29,1.944,0.204,7,reviewed,us,us
