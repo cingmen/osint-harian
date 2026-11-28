@@ -1,0 +1,41 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-11-28T13:24:18.090Z,38.090167999268,-119.827003479,5.2600002288818,2.98,ml,13,121,0.4451,0.73,nc,nc75470816,2026-11-28T16:06:52.393Z,"16 km NNW of Hetch Hetchy Reservoir, CA",earthquake,3.13,48.8400002,0.38,33,reviewed,nc,nc
+2026-11-28T13:15:06.781Z,53.7187,158.0792,188.422,6.7,mww,66,80,0.653,1.44,us,us6000ue3p,2026-11-28T15:23:37.816Z,"62 km NNW of Yelizovo, Russia",earthquake,7.1,6.266,0.057,30,reviewed,us,us
+2026-11-28T11:10:50.727Z,56.6557,-147.9649,10,3.3,ml,17,263,2.753,0.59,us,us6000ue3e,2026-11-28T11:17:50.040Z,"282 km ESE of Chiniak, Alaska",earthquake,11.36,2.02,0.052,48,reviewed,us,us
+2026-11-28T11:07:21.794Z,1.3146,127.9534,161.068,4.7,mb,42,102,6.187,0.5,us,us6000ue3f,2026-11-28T11:26:10.040Z,"46 km S of Tobelo, Indonesia",earthquake,11.59,7.54,0.091,37,reviewed,us,us
+2026-11-28T10:53:26.944Z,42.5833,-108.1827,5,2.5,ml,31,103,1.032,0.74,us,us6000ue3d,2026-11-28T11:00:54.040Z,"30 km WNW of Jeffrey City, Wyoming",earthquake,1.85,1.928,0.047,60,reviewed,us,us
+2026-11-28T09:16:40.051Z,-18.5231,-172.7339,10,4.6,mb,14,110,2.712,0.38,us,us6000ue32,2026-11-28T10:07:22.040Z,"132 km E of Neiafu, Tonga",earthquake,11.8,1.946,0.182,9,reviewed,us,us
+2026-11-28T08:38:33.572Z,28.763,-99.036,7.913,3,ml,22,73,0.1,0.3,tx,tx2026xkgoex,2026-11-28T15:09:27.156Z,"15 km SSE of Pearsall, Texas",earthquake,1.9311780866212,1.2741470285798,0.1,15,reviewed,tx,tx
+2026-11-28T08:30:38.530Z,4.7979,94.1555,33.891,4.5,mb,31,174,9.443,0.72,us,us6000ue2z,2026-11-28T09:24:34.040Z,"154 km WSW of Banda Aceh, Indonesia",earthquake,14.78,5.437,0.113,23,reviewed,us,us
+2026-11-28T07:10:48.993Z,31.9967,-103.8251,8.254,2.7,ml,31,36,0.097,0.34,us,us6000ue2m,2026-11-28T07:16:43.040Z,"34 km SE of Malaga, New Mexico",earthquake,1.65,8.444,0.056,42,reviewed,us,us
+2026-11-28T06:29:20.850Z,38.508333333333,-112.914,2.26,2.47,ml,21,93,0.01275,0.1,uu,uu80166341,2026-11-28T13:56:19.180Z,"14 km NE of Milford, Utah",earthquake,0.42,0.49,0.19018785553168,9,reviewed,uu,uu
+2026-11-28T06:11:42.401Z,61.333,-150.163,39.5,4,ml,160,20,0.2,0.9,ak,aka2026xnvqjt,2026-11-28T16:50:43.277Z,"10 km WSW of Point MacKenzie, Alaska",earthquake,1.9,1.6638,0.1,118,reviewed,ak,ak
+2026-11-28T05:57:06.990Z,20.325166666667,-155.98033333333,31.39,3.25,ml,63,145,0.2758,0.15,hv,hv75077417,2026-11-28T07:28:36.404Z,"17 km WNW of Hāwī, Hawaii",earthquake,0.53,0.83,0.29087622860566,37,reviewed,hv,hv
+2026-11-28T05:24:12.195Z,55.573,-155.284,73.3,2.8,ml,23,250,1.2,0.6,ak,aka2026xnubpo,2026-11-28T05:37:15.040Z,"167 km SSW of Akhiok, Alaska",earthquake,25.1,15.3346,0.1,8,automatic,ak,ak
+2026-11-28T04:33:37.000Z,20.095832824707,-155.8741607666,23.409999847412,2.49,md,37,248,0.09587,0.170000002,hv,hv75077382,2026-11-28T05:12:51.300Z,"14 km NNW of Puako, Hawaii",earthquake,0.69,1.15999997,0.22404971408897,10,automatic,hv,hv
+2026-11-28T03:46:46.520Z,62.338,-149.644,56.3,2.8,ml,112,32,0.3,0.8,ak,aka2026xnqusk,2026-11-28T04:27:03.543Z,"22 km NNE of Susitna North, Alaska",earthquake,1.8,2.9984,0.1,74,automatic,ak,ak
+2026-11-28T03:33:28.880Z,36.040832519531,-121.04566955566,8.1899995803833,3.24,ml,71,53,0.1073,0.15,nc,nc75470411,2026-11-28T05:24:52.632Z,"10 km SSW of San Lucas, CA",earthquake,0.21,1,0.193,19,automatic,nc,nc
+2026-11-28T03:08:28.526Z,47.0585,146.9156,357.811,4.2,mb,53,132,2.845,1.01,us,us6000ue1p,2026-11-28T03:22:23.040Z,"216 km NNW of Kuril’sk, Russia",earthquake,10.62,8.828,0.048,120,reviewed,us,us
+2026-11-28T02:59:07.178Z,56.395,-149.692,10,3.1,ml,15,312,2.1,0.5,ak,aka2026xnpfep,2026-11-28T03:33:52.054Z,"207 km SE of Chiniak, Alaska",earthquake,20.3,0,0.1,13,reviewed,ak,ak
+2026-11-28T02:55:35.595Z,-18.945,-70.2869,78.805,4.6,mb,34,106,0.573,1.09,us,us6000ue1k,2026-11-28T03:33:54.152Z,"26 km NNW of Cuya, Chile",earthquake,5.13,7.275,0.122,20,reviewed,us,us
+2026-11-28T02:25:05.520Z,-24.299,-67.2363,174.617,5.2,mww,59,60,1.595,1.28,us,us6000ue1h,2026-11-28T02:37:27.040Z,"93 km W of San Antonio de los Cobres, Argentina",earthquake,5.55,7.53,0.051,37,reviewed,us,us
+2026-11-28T01:42:28.640Z,38.793334960938,-122.75183105469,0.87999999523163,2.48,md,55,45,0.009535,0.05,nc,nc75470356,2026-11-28T01:50:56.865Z,"2 km NNE of The Geysers, CA",earthquake,0.14,0.200000003,0.15,68,automatic,nc,nc
+2026-11-28T01:36:46.461Z,2.2665,125.9667,55.237,4.7,mb,30,106,9.533,0.77,us,us6000ue1d,2026-11-28T01:55:17.040Z,"130 km NE of Bitung, Indonesia",earthquake,14.01,9.025,0.12,21,reviewed,us,us
+2026-11-28T01:17:42.722Z,22.2546,101.7463,10,5.1,mww,43,80,2.39,0.65,us,us6000ue1b,2026-11-28T01:58:04.066Z,"73 km NNW of Phôngsali, Laos",earthquake,8.9,1.87,0.089,12,reviewed,us,us
+2026-11-28T01:08:45.950Z,-36.0927,178.3785,10,4.8,mb,31,129,1.467,0.82,us,us6000ue1a,2026-11-28T01:35:43.040Z,"167 km N of Hicks Bay, New Zealand",earthquake,8.85,1.948,0.161,12,reviewed,us,us
+2026-11-28T00:20:19.976Z,22.0658,142.7746,295.053,4.4,mb,57,132,14.021,0.66,us,us6000ue12,2026-11-28T00:47:55.040Z,"Volcano Islands, Japan region",earthquake,13.57,9.003,0.065,69,reviewed,us,us
+2026-11-28T00:06:03.820Z,19.091,-66.442333333333,23.38,3.16,md,22,201,0.7718,0.14,pr,pr71540248,2026-11-28T03:48:02.040Z,"69 km N of Tierras Nuevas Poniente, Puerto Rico",earthquake,0.51,31.61,0.0072520179907964,8,reviewed,pr,pr
+2026-11-28T00:01:29.482Z,29.111,-97.769,6.8255,3.1,ml,34,75,0.1,0.4,tx,tx2026xjpkqg,2026-11-28T00:11:14.040Z,"17 km S of Nixon, Texas",earthquake,0.71574713191144,0.71005178318478,0.2,18,reviewed,tx,tx
+2026-11-27T23:59:10.487Z,60.085,-153.395,167.1,2.7,ml,103,99,0.1,0.7,ak,aka2026xnjflg,2026-11-28T03:40:00.040Z,"51 km NE of Pedro Bay, Alaska",earthquake,4,1.6142,0.4,67,automatic,ak,ak
+2026-11-27T23:53:21.610Z,36.567832946777,-121.186668396,5.2699999809265,2.48,md,51,40,0.003993,0.25,nc,nc75470306,2026-11-28T00:32:23.520Z,"6 km NW of Pinnacles, CA",earthquake,0.3,1.01999998,0.18,47,automatic,nc,nc
+2026-11-27T23:49:54.580Z,36.56583404541,-121.18933105469,5.3000001907349,2.58,md,61,39,0.006655,0.27,nc,nc75470301,2026-11-28T00:12:24.419Z,"6 km NW of Pinnacles, CA",earthquake,0.29,1,0.15,64,automatic,nc,nc
+2026-11-27T23:41:53.872Z,0.2415,122.7,316.637,4,mb,26,124,5.994,0.92,us,us6000ue0r,2026-11-28T03:30:36.040Z,"51 km SW of Gorontalo, Indonesia",earthquake,11.01,8.549,0.119,20,reviewed,us,us
+2026-11-27T23:01:33.029Z,34.855,-108.5239,5,3.3,ml,28,46,1.032,1.08,us,us6000ue0m,2026-11-28T06:17:31.040Z,"19 km SSW of Pinehill, New Mexico",earthquake,1.4,1.956,0.041,79,reviewed,us,us
+2026-11-27T22:55:46.923Z,61.959,-149.23,15.1,2.9,ml,109,28,0.2,1.1,ak,aka2026xnhclh,2026-11-28T03:04:02.040Z,"23 km N of Fishhook, Alaska",earthquake,1.7,1.6506,0.2,78,automatic,ak,ak
+2026-11-27T22:27:55.801Z,37.563,-117.6843,4.0396,3.51,ml,13,60,0.187,0.1476,nn,nn00927525,2026-11-28T00:30:56.649Z,"21 km SSW of Silver Peak, Nevada",earthquake,,2.9596,0.5,6,reviewed,nn,nn
+2026-11-27T21:54:39.854Z,43.5472,-71.5339,9.582,2.5,ml,24,98,0.357,0.57,us,us6000ue09,2026-11-28T16:52:02.610Z,"5 km WNW of Laconia, New Hampshire",earthquake,1.68,4.473,0.085,18,reviewed,us,us
+2026-11-27T21:47:28.211Z,31.1518,140.3307,10,4.5,mb,27,154,5.017,0.83,us,us6000ue0a,2026-11-27T22:56:55.040Z,"Izu Islands, Japan region",earthquake,12.74,1.949,0.124,19,reviewed,us,us
+2026-11-27T20:55:14.936Z,61.918,-149.96,5.6,3.3,ml,131,27,0.5,1.4,ak,aka2026xndbvp,2026-11-28T06:41:35.769Z,"19 km NNE of Willow, Alaska",earthquake,1.8,1.3151,0.1,89,automatic,ak,ak
+2026-11-27T20:08:46.850Z,18.1745,-68.7018,74,3.58,md,22,217,0.4667,0.44,pr,pr2026331001,2026-11-27T21:17:39.736Z,"24 km SSW of Boca de Yuma, Dominican Republic",earthquake,4.05,2.82,0.19,9,reviewed,pr,pr
+2026-11-27T18:53:03.858Z,62.139,-149.591,56.2,2.8,ml,91,56,0.5,0.8,ak,aka2026xmyzzg,2026-11-27T19:11:07.542Z,"13 km E of Susitna North, Alaska",earthquake,2.1,3.9596,0.2,60,automatic,ak,ak
+2026-11-27T17:50:13.569Z,59.285,-152.491,64.5,3,ml,125,95,0.5,0.7,ak,aka2026xmwxqt,2026-11-27T17:55:34.028Z,"33 km WSW of Nanwalek, Alaska",earthquake,2.8,2.2558,0.2,88,automatic,ak,ak
