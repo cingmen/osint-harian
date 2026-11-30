@@ -1,0 +1,81 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-11-30T15:50:25.277Z,14.1818,-91.5825,83.91,4.7,mb,91,167,1.771,0.87,us,us6000uej0,2026-11-30T16:49:52.040Z,"26 km WSW of Tiquisate, Guatemala",earthquake,8.92,7.977,0.045,152,reviewed,us,us
+2026-11-30T15:16:41.751Z,-41.7984,-71.3646,211.722,4.7,mb,81,125,1.228,0.47,us,us6000ueit,2026-11-30T16:02:08.040Z,"22 km NE of El Bolsón, Argentina",earthquake,8.98,6.441,0.054,104,reviewed,us,us
+2026-11-30T14:23:21.380Z,18.852333333333,-64.69,11.31,2.99,md,4,275,0.4349,0.2,pr,pr71540498,2026-11-30T14:40:20.870Z,"58 km N of Cruz Bay, U.S. Virgin Islands",earthquake,1.57,3.83,0.0130486273001,3,reviewed,pr,pr
+2026-11-30T13:51:06.936Z,62.684,-149.444,5,2.6,ml,34,44,0.3,0.6,ak,aka2026xsczwr,2026-11-30T13:54:56.183Z,"42 km NE of Chase, Alaska",earthquake,2.3,,0.3,22,automatic,ak,ak
+2026-11-30T13:36:01.655Z,16.4862,-93.5133,145.107,6.8,mww,101,42,1.337,1.1,us,us6000uei4,2026-11-30T16:51:41.303Z,"8 km WNW of Nuevo México, Mexico",earthquake,6.93,5.801,0.033,88,reviewed,us,us
+2026-11-30T13:11:52.859Z,51.7199,176.7548,10,4.5,mb,56,117,1.151,1.21,us,us6000uei5,2026-11-30T15:36:37.040Z,"273 km ESE of Attu Station, Alaska",earthquake,10.92,1.902,0.102,28,reviewed,us,us
+2026-11-30T13:00:00.599Z,52.1757,177.0991,10,5,mb,67,92,0.934,1.14,us,us6000uei0,2026-11-30T15:05:51.475Z,"275 km ESE of Attu Station, Alaska",earthquake,9.15,1.856,0.049,131,reviewed,us,us
+2026-11-30T12:53:16.359Z,51.7523,176.5827,10,5.2,mb,85,82,1.211,1.39,us,us6000uehy,2026-11-30T15:01:45.612Z,"261 km ESE of Attu Station, Alaska",earthquake,8.13,1.784,0.032,402,reviewed,us,us
+2026-11-30T12:37:33.920Z,33.8685,-118.41233,11.03,2.46,ml,108,112,0.06732,0.24,ci,ci41583368,2026-11-30T16:40:20.642Z,"1 km WNW of Hermosa Beach, CA",earthquake,0.19,0.28,0.22,26,automatic,ci,ci
+2026-11-30T11:01:37.210Z,19.016,-67.057833333333,10.38,2.96,md,9,310,0.5479,0.17,pr,pr71540458,2026-11-30T11:30:10.660Z,"57 km N of Isabela, Puerto Rico",earthquake,2.62,3.89,0.048357137971782,5,reviewed,pr,pr
+2026-11-30T10:33:59.363Z,23.8036,-46.3452,10,5.3,mb,96,56,15.674,0.9,us,us6000uehk,2026-11-30T10:51:07.040Z,"northern Mid-Atlantic Ridge",earthquake,9.97,1.859,0.031,356,reviewed,us,us
+2026-11-30T10:32:20.269Z,-19.0523,169.5922,294.788,5,mb,28,106,4.07,1.02,us,us6000uehf,2026-11-30T10:55:21.040Z,"63 km NNE of Isangel, Vanuatu",earthquake,12.26,10.698,0.091,38,reviewed,us,us
+2026-11-30T09:16:50.704Z,56.048,-153.053,23.9,3.2,ml,44,227,0.8,0.7,ak,aka2026xrtwbj,2026-11-30T09:21:15.170Z,"121 km SE of Akhiok, Alaska",earthquake,11.2,6.424,0.2,29,automatic,ak,ak
+2026-11-30T08:54:25.220Z,18.495833333333,-64.997333333333,29.42,3.06,md,6,203,0.1478,0.08,pr,pr71540443,2026-11-30T09:28:33.500Z,"18 km NNW of Charlotte Amalie, U.S. Virgin Islands",earthquake,4.84,2.84,0.053056052590679,5,reviewed,pr,pr
+2026-11-30T08:25:07.870Z,18.805333333333,-65.833666666667,24.93,2.82,md,18,219,0.5476,0.19,pr,pr71540438,2026-11-30T09:01:29.350Z,"41 km N of Suárez, Puerto Rico",earthquake,0.86,8.31,0.12554759941862,11,reviewed,pr,pr
+2026-11-30T08:23:14.687Z,51.865,177.279,10.6,4,ml,10,185,0.8,0.3,ak,aka2026xrsbpi,2026-11-30T09:40:02.395Z,"299 km ESE of Attu Station, Alaska",earthquake,17.7,3.5308,0.1,8,reviewed,ak,ak
+2026-11-30T07:49:00.239Z,-44.4711,168.2714,10,4.6,mwr,36,86,0.317,0.89,us,us6000uegm,2026-11-30T11:08:01.536Z,"64 km NNW of Arthurs Point, New Zealand",earthquake,2.25,1.896,0.05,39,reviewed,us,us
+2026-11-30T07:45:42.833Z,51.9558,176.9512,10,4.6,mb,90,98,0.965,0.67,us,us6000uegn,2026-11-30T08:04:18.040Z,"274 km ESE of Attu Station, Alaska",earthquake,7.72,1.854,0.055,101,reviewed,us,us
+2026-11-30T07:40:24.805Z,51.879,176.912,3.6,4.2,ml,12,190,1,0.9,ak,aka2026xrqqno,2026-11-30T08:18:49.065Z,"275 km ESE of Attu Station, Alaska",earthquake,19.1,3.2932,0.1,8,reviewed,ak,ak
+2026-11-30T07:22:01.015Z,56.843,-153.966,32.1,3.3,ml,55,150,0.3,0.9,ak,aka2026xrqana,2026-11-30T08:34:40.145Z,"16 km SE of Akhiok, Alaska",earthquake,6.4,4.7209,0.1,42,reviewed,ak,ak
+2026-11-30T07:19:20.469Z,56.132,-153.08,29.1,3.6,ml,60,228,0.7,0.8,ak,aka2026xrpwdq,2026-11-30T08:30:33.162Z,"112 km SE of Akhiok, Alaska",earthquake,5.7,4.3541,0.1,41,reviewed,ak,ak
+2026-11-30T07:18:43.600Z,56.227,-153.102,32.5,3.1,ml,24,252,0.7,0.3,ak,aka2026xrpxui,2026-11-30T08:32:03.499Z,"103 km SE of Akhiok, Alaska",earthquake,8.9,10.0758,0.2,30,reviewed,ak,ak
+2026-11-30T07:14:43.418Z,51.811,177.274,7,4.2,ml,14,330,0.8,0.4,ak,aka2026xrpueh,2026-11-30T07:36:07.123Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,18,3.0289,0.2,11,reviewed,ak,ak
+2026-11-30T07:12:25.239Z,-28.1181,-178.1296,93.38,5.2,mb,42,73,9.88,0.56,us,us6000uegc,2026-11-30T07:32:03.040Z,"Kermadec Islands region",earthquake,11.61,8.294,0.06,92,reviewed,us,us
+2026-11-30T07:07:25.195Z,51.932,176.9697,10,4.5,mb,91,163,0.954,0.44,us,us6000uegb,2026-11-30T08:54:47.040Z,"276 km ESE of Attu Station, Alaska",earthquake,7.23,1.92,0.069,61,reviewed,us,us
+2026-11-30T07:04:42.543Z,51.6758,177.0918,10,4.9,mb,83,108,0.922,0.67,us,us6000ueg9,2026-11-30T07:27:41.350Z,"296 km ESE of Attu Station, Alaska",earthquake,7.21,1.851,0.054,107,reviewed,us,us
+2026-11-30T06:55:31.535Z,51.863,177.453,8.8,4.4,ml,12,182,0.7,0.3,ak,aka2026xrpdmn,2026-11-30T08:48:14.263Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,14.4,3.1969,0.1,6,reviewed,ak,ak
+2026-11-30T06:52:54.844Z,52.178,177.278,10,5.4,mb,84,75,0.828,0.82,us,us6000ueg6,2026-11-30T08:57:14.926Z,"287 km ESE of Attu Station, Alaska",earthquake,6.62,1.85,0.03,381,reviewed,us,us
+2026-11-30T06:41:42.853Z,51.87,177.338,7.4,3.7,ml,9,331,0.7,0.3,ak,aka2026xrorqy,2026-11-30T07:02:39.803Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,23.9,7.2397,0.2,8,reviewed,ak,ak
+2026-11-30T06:25:01.146Z,52.202,177.2298,10,4.9,mb,64,82,0.824,0.77,us,us6000uefv,2026-11-30T06:47:37.945Z,"283 km ESE of Attu Station, Alaska",earthquake,6.5,1.836,0.043,173,reviewed,us,us
+2026-11-30T06:21:43.969Z,51.793,176.98,10,4.3,mb,95,188,0.961,0.46,us,us6000uefx,2026-11-30T09:36:16.040Z,"283 km ESE of Attu Station, Alaska",earthquake,4.26,1.936,0.061,75,reviewed,us,us
+2026-11-30T06:10:04.095Z,51.837,177.339,8,3.9,ml,12,186,0.7,0.5,ak,aka2026xrnqcw,2026-11-30T06:58:14.878Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,15.9,3.7435,0.1,9,reviewed,ak,ak
+2026-11-30T06:04:56.435Z,51.768,177.005,6.4,4.3,ml,15,195,1,0.6,ak,aka2026xrnlup,2026-11-30T06:51:50.444Z,"286 km ESE of Attu Station, Alaska",earthquake,16.4,3.4598,0.1,13,reviewed,ak,ak
+2026-11-30T05:55:50.560Z,51.834,177.321,16.6,3.9,ml,11,186,0.7,0.8,ak,aka2026xrndth,2026-11-30T06:56:06.945Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,15.6,4.7843,0.2,9,reviewed,ak,ak
+2026-11-30T05:52:35.817Z,51.984,177.155,3.9,4.1,ml,14,179,0.8,0.6,ak,aka2026xrnbcn,2026-11-30T06:54:00.067Z,"286 km ESE of Attu Station, Alaska",earthquake,20,3.4369,0.2,11,reviewed,ak,ak
+2026-11-30T05:47:07.900Z,51.865,177.146,7.6,4.4,ml,24,187,0.9,0.8,ak,aka2026xrmwhp,2026-11-30T07:00:26.783Z,"291 km ESE of Attu Station, Alaska",earthquake,16.4,2.7364,0.1,19,reviewed,ak,ak
+2026-11-30T05:45:46.894Z,56.141,-153.082,28.4,2.9,ml,55,224,0.8,1.2,ak,aka2026xrmvli,2026-11-30T05:48:29.931Z,"111 km SE of Akhiok, Alaska",earthquake,10.9,5.9456,0.2,18,automatic,ak,ak
+2026-11-30T05:21:59.417Z,51.6339,176.7996,10,5.3,mb,101,83,1.108,0.86,us,us6000uefc,2026-11-30T07:32:01.640Z,"281 km ESE of Attu Station, Alaska",earthquake,7.6,1.87,0.037,243,reviewed,us,us
+2026-11-30T05:18:25.936Z,51.7009,177.2714,10,5,mb,74,115,0.808,0.85,us,us6000uef8,2026-11-30T07:26:14.644Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,6.86,1.856,0.045,157,reviewed,us,us
+2026-11-30T05:12:54.435Z,51.483,177.008,2.3,4.2,ml,20,329,1,0.5,ak,aka2026xrlrzq,2026-11-30T05:55:14.460Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,16.6,3.5391,0.1,14,reviewed,ak,ak
+2026-11-30T05:04:36.701Z,51.5867,177.2345,10,4.2,mb,61,203,0.871,0.62,us,us6000uef9,2026-11-30T14:27:36.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,6.39,1.922,0.088,36,reviewed,us,us
+2026-11-30T04:55:15.285Z,51.5943,176.6219,10,4.8,mb,57,122,1.263,1.04,us,us6000uef2,2026-11-30T05:44:25.964Z,"272 km ESE of Attu Station, Alaska",earthquake,11.29,1.893,0.057,95,reviewed,us,us
+2026-11-30T04:53:58.114Z,51.711,176.97,9.1,4.1,ml,15,199,1,0.5,ak,aka2026xrlces,2026-11-30T05:35:53.016Z,"287 km ESE of Attu Station, Alaska",earthquake,15.5,3.4328,0.2,12,reviewed,ak,ak
+2026-11-30T04:38:53.322Z,51.773,176.885,8.4,4.4,ml,13,197,1,0.7,ak,aka2026xrkpep,2026-11-30T05:33:53.488Z,"279 km ESE of Attu Station, Alaska",earthquake,20.6,3.1368,0.2,9,reviewed,ak,ak
+2026-11-30T04:36:02.768Z,51.9398,177.2183,15.145,4.7,mb,61,106,0.837,1.01,us,us6000ueey,2026-11-30T05:29:27.677Z,"292 km ESE of Attu Station, Alaska",earthquake,9.56,4.635,0.073,57,reviewed,us,us
+2026-11-30T04:32:33.438Z,51.9744,177.1106,5.698,4.2,mb,47,106,0.866,0.84,us,us6000uef5,2026-11-30T06:42:22.040Z,"284 km ESE of Attu Station, Alaska",earthquake,6.89,4.316,0.092,33,reviewed,us,us
+2026-11-30T04:29:20.926Z,51.5253,176.5733,10,4.3,mb,32,200,1.314,0.67,us,us6000uefq,2026-11-30T06:33:07.040Z,"274 km ESE of Attu Station, Alaska",earthquake,10.6,1.982,0.105,26,reviewed,us,us
+2026-11-30T04:28:24.929Z,51.5989,176.819,16.064,4.2,mb,38,207,1.107,1.26,us,us6000uef4,2026-11-30T06:27:16.040Z,"284 km ESE of Attu Station, Alaska",earthquake,4.2,8.906,0.118,20,reviewed,us,us
+2026-11-30T04:25:20.324Z,51.7962,177.0005,10,3.8,mb,29,193,0.948,0.95,us,us6000uef0,2026-11-30T06:20:46.040Z,"285 km ESE of Attu Station, Alaska",earthquake,5.84,1.971,0.161,10,reviewed,us,us
+2026-11-30T03:54:52.943Z,51.7293,177.0887,10,4.4,mb,28,166,2.093,1.01,us,us6000uefi,2026-11-30T06:04:11.040Z,"293 km ESE of Attu Station, Alaska",earthquake,10.91,1.967,0.114,22,reviewed,us,us
+2026-11-30T03:54:31.742Z,51.6564,177.0385,24.449,4.1,mb,44,201,0.959,0.78,us,us6000ueew,2026-11-30T06:00:15.040Z,"294 km ESE of Attu Station, Alaska",earthquake,6.93,7.308,0.14,14,reviewed,us,us
+2026-11-30T03:51:59.416Z,57.427,-154.488,28.4,4.6,ml,214,75,0.7,1,ak,aka2026xrjakc,2026-11-30T04:40:32.015Z,"15 km S of Karluk, Alaska",earthquake,1.9,2.1371,0.2,103,reviewed,ak,ak
+2026-11-30T03:51:22.230Z,51.6673,177.1727,8.629,4.1,mb,19,199,0.877,0.32,us,us6000uees,2026-11-30T05:53:44.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,2.89,7.932,0.302,3,reviewed,us,us
+2026-11-30T03:47:17.933Z,52.1443,177.3519,10.818,4.8,mb,59,97,0.736,0.84,us,us6000ueem,2026-11-30T05:01:27.040Z,"293 km ESE of Attu Station, Alaska",earthquake,6.97,4.498,0.068,67,reviewed,us,us
+2026-11-30T03:44:06.949Z,61.757,-150.12,5,3.5,ml,44,67,0.6,0.8,ak,aka2026xritou,2026-11-30T11:09:50.185Z,"4 km WNW of Willow, Alaska",earthquake,2.3,,0.4,5,automatic,ak,ak
+2026-11-30T03:35:07.213Z,51.7667,177.0082,10,5.6,mb,36,119,0.987,1.16,us,us6000ueee,2026-11-30T05:41:12.379Z,"287 km ESE of Attu Station, Alaska",earthquake,9.02,1.942,0.068,77,reviewed,us,us
+2026-11-30T03:28:27.923Z,51.6562,176.9375,10,4,mb,34,202,1.019,0.51,us,us6000ueek,2026-11-30T04:44:20.040Z,"288 km ESE of Attu Station, Alaska",earthquake,2.69,1.926,0.26,4,reviewed,us,us
+2026-11-30T03:24:42.679Z,51.7895,176.9232,10,4.6,mb,43,114,0.996,0.79,us,us6000ueej,2026-11-30T04:32:39.040Z,"280 km ESE of Attu Station, Alaska",earthquake,5.35,1.891,0.137,16,reviewed,us,us
+2026-11-30T03:19:32.760Z,17.838333333333,-65.111833333333,13.21,2.8,md,16,174,0.3416,0.3,pr,pr71540418,2026-11-30T03:57:43.410Z,"40 km WNW of Saint Croix, U.S. Virgin Islands",earthquake,0.83,1.77,0.059477385516272,9,reviewed,pr,pr
+2026-11-30T03:18:11.468Z,51.5397,176.7658,19.348,5.4,mb,59,70,1.594,0.64,us,us6000ueea,2026-11-30T05:26:41.956Z,"284 km ESE of Attu Station, Alaska",earthquake,11.45,4.839,0.071,68,reviewed,us,us
+2026-11-30T03:12:50.907Z,51.9239,177.1265,10,6,mb,63,70,0.857,1.06,us,us6000uee7,2026-11-30T05:18:57.733Z,"287 km ESE of Attu Station, Alaska",earthquake,6.41,1.865,0.065,88,reviewed,us,us
+2026-11-30T03:07:41.480Z,51.7693,177.1494,10,7.4,mww,82,37,0.901,1.42,us,us6000uee5,2026-11-30T15:21:23.092Z,"295 km ESE of Attu Station, Alaska",earthquake,7.63,1.841,0.048,42,reviewed,us,us
+2026-11-30T02:48:30.339Z,35.598,76.535,37.861,5.1,mww,91,44,3.32,1.2,us,us6000uee1,2026-11-30T05:00:46.040Z,"78 km NNW of Thang, India",earthquake,7.08,5.49,0.098,10,reviewed,us,us
+2026-11-30T01:49:09.712Z,6.2609,-82.6469,10,4.4,mb,23,173,3.04,0.74,us,us6000uedw,2026-11-30T02:27:30.040Z,"197 km S of Burica, Panama",earthquake,8.97,1.978,0.089,36,reviewed,us,us
+2026-11-30T00:47:32.470Z,33.84517,-118.48067,10.42,3.55,mw,133,63,0.1074,0.310000002,ci,ci41583048,2026-11-30T16:28:15.415Z,"8 km WSW of Hermosa Beach, CA",earthquake,0.37,0.629999995,,7,reviewed,ci,ci
+2026-11-30T00:44:12.749Z,52.588,-161.866,18.3,3.5,ml,28,255,2.3,0.6,ak,aka2026xrcsge,2026-11-30T09:49:16.229Z,"272 km SSE of False Pass, Alaska",earthquake,16.7,12.3032,0.2,14,reviewed,ak,ak
+2026-11-30T00:19:06.606Z,62.079,-150.385,55.6,2.6,ml,95,40,0.3,0.8,ak,aka2026xrbxur,2026-11-30T00:21:54.982Z,"27 km SSW of Trapper Creek, Alaska",earthquake,2,3.1458,0.1,55,automatic,ak,ak
+2026-11-29T23:37:46.500Z,40.363998413086,-125.24050140381,23.079999923706,3.25,ml,32,298,0.6906,0.34,nc,nc75471581,2026-11-30T04:50:25.040Z,"81 km W of Petrolia, CA",earthquake,8.98,28.4099998,0.31,7,automatic,nc,nc
+2026-11-29T22:36:13.190Z,19.1795,-68.7806,21,3.52,md,16,192,0.4223,0.35,pr,pr2026333000,2026-11-30T04:22:08.040Z,"35 km NE of Miches, Dominican Republic",earthquake,1.26,26.8,0.17,9,reviewed,pr,pr
+2026-11-29T21:54:22.785Z,31.4933,-104.0472,9.141,2.5,mb_lg,31,66,0.179,0.38,us,us6000ued6,2026-11-30T04:12:54.040Z,"31 km NW of Toyah, Texas",earthquake,1.31,7.719,0.128,27,reviewed,us,us
+2026-11-29T21:48:19.702Z,-7.6218,-13.5129,10,5,mb,36,69,0.894,0.71,us,us6000ued7,2026-11-30T04:01:26.040Z,"104 km ENE of Georgetown, Saint Helena",earthquake,7.45,1.859,0.067,71,reviewed,us,us
+2026-11-29T21:27:24.540Z,31.544,-104.062,7.2406,3.1,ml,53,62,0,0.2,tx,tx2026xnbtiv,2026-11-30T15:56:42.635Z,"36 km NW of Toyah, Texas",earthquake,0.42125411886216,0.44401968565686,0.1,29,reviewed,tx,tx
+2026-11-29T20:29:07.811Z,-12.8423,166.345,10,5.2,mww,83,65,7.914,0.82,us,us6000uecw,2026-11-29T20:46:56.040Z,"173 km NW of Sola, Vanuatu",earthquake,10.55,1.876,0.086,13,reviewed,us,us
+2026-11-29T20:12:52.810Z,38.516166666667,-112.92333333333,3.94,3.21,ml,36,49,0.02081,0.17,uu,uu80166726,2026-11-30T16:25:45.003Z,"15 km NNE of Milford, Utah",earthquake,0.27,0.4,0.1794863022098,29,reviewed,uu,uu
+2026-11-29T19:41:09.020Z,17.9525,-66.8295,10.83,2.46,md,17,208,0.05241,0.11,pr,pr71540368,2026-11-29T20:07:59.080Z,"4 km SSW of Indios, Puerto Rico",earthquake,0.43,0.37,0.10998065528577,7,reviewed,pr,pr
+2026-11-29T19:32:42.642Z,7.5906,-80.3943,10,4.6,mb,44,133,1.66,1.06,us,us6000ueci,2026-11-29T19:56:45.040Z,"5 km SSW of Bayano, Panama",earthquake,6.6,1.925,0.105,27,reviewed,us,us
+2026-11-29T18:37:06.230Z,38.069666666667,-112.75283333333,7.13,2.52,ml,27,37,0.225,0.21,uu,uu80166701,2026-11-30T14:51:01.840Z,"20 km N of Paragonah, Utah",earthquake,0.38,1.09,0.16341401712516,18,reviewed,uu,uu
+2026-11-29T17:53:10.603Z,51.33,-178.205,18.1,3.5,ml,34,204,0.4,0.6,ak,aka2026xqpbex,2026-11-29T19:30:48.966Z,"124 km WSW of Adak, Alaska",earthquake,6,2.3857,0.1,25,reviewed,ak,ak
+2026-11-29T17:19:48.150Z,33.848,-118.46117,11.66,2.97,ml,111,62,0.09819,0.25999999,ci,ci41582824,2026-11-30T01:59:59.533Z,"6 km WSW of Hermosa Beach, CA",earthquake,0.29,0.400000006,0.26,19,reviewed,ci,ci
+2026-11-29T17:04:37.471Z,53.6988,158.034,188.452,4.5,mb,74,121,0.625,0.78,us,us6000uec7,2026-11-29T17:21:46.040Z,"61 km NNW of Yelizovo, Russia",earthquake,13.27,5.593,0.041,176,reviewed,us,us
