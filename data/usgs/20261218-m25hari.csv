@@ -1,0 +1,39 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-12-17T18:57:20.125Z,-58.9473,-25.6355,103.648,4.8,mb,50,89,7.591,0.62,us,usd001616m,2026-12-17T19:27:58.040Z,"South Sandwich Islands region",earthquake,13.16,6.996,0.083,45,reviewed,us,us
+2026-12-17T17:43:15.002Z,55.377,-158.52,11.1,2.8,ml,9,312,0.8,0.2,ak,aka2026yxvcto,2026-12-17T17:44:32.422Z,"71 km SSE of Perryville, Alaska",earthquake,57.2,11.2436,0.2,5,automatic,ak,ak
+2026-12-17T17:10:18.986Z,59.059,-153.069,73.2,3.3,ml,124,89,0.3,0.9,ak,aka2026yxuabd,2026-12-17T17:27:44.040Z,"73 km WSW of Nanwalek, Alaska",earthquake,3.1,2.285,0.2,84,automatic,ak,ak
+2026-12-17T16:53:14.201Z,27.964,139.6236,511.107,4.5,mb,95,110,7.576,0.73,us,us7000u6uf,2026-12-17T17:11:44.040Z,"Bonin Islands, Japan region",earthquake,11.55,8.599,0.038,201,reviewed,us,us
+2026-12-17T16:26:51.584Z,62.913,-150.52,95.5,3.9,ml,163,26,0.4,1.1,ak,aka2026yxsoot,2026-12-17T18:31:46.138Z,"48 km NNE of Petersville, Alaska",earthquake,1.9,1.974,0.2,117,reviewed,ak,ak
+2026-12-17T15:42:26.109Z,-7.7548,120.4365,10,4.8,mb,29,129,2.807,0.63,us,us7000u6td,2026-12-17T16:00:02.040Z,"94 km N of Ruteng, Indonesia",earthquake,11,1.881,0.119,22,reviewed,us,us
+2026-12-17T15:00:33.769Z,61.453,-150.219,51.4,2.9,ml,93,37,0.3,0.8,ak,aka2026yxprtc,2026-12-17T15:03:22.647Z,"16 km WSW of Big Lake, Alaska",earthquake,2,2.7118,0.1,53,automatic,ak,ak
+2026-12-17T14:50:41.314Z,55.167,-158.296,5,3,ml,7,324,1.1,0.2,ak,aka2026yxpinr,2026-12-17T14:52:22.573Z,"98 km SSE of Perryville, Alaska",earthquake,15.8,,0.1,6,automatic,ak,ak
+2026-12-17T14:36:57.427Z,-7.8869,120.3596,13.121,5.1,mb,79,65,2.917,0.76,us,us7000u6t1,2026-12-17T15:11:52.040Z,"80 km N of Ruteng, Indonesia",earthquake,9.25,3.305,0.076,56,reviewed,us,us
+2026-12-17T13:16:15.423Z,54.783,-158.225,2.6,3.6,ml,28,227,1.4,0.5,ak,aka2026yxmflk,2026-12-17T16:54:35.708Z,"138 km SSE of Perryville, Alaska",earthquake,6.4,8.5163,0.1,19,reviewed,ak,ak
+2026-12-17T12:58:50.117Z,54.785,-158.15,8.1,4,ml,35,207,1.4,0.7,ak,aka2026yxlqfo,2026-12-17T16:48:31.090Z,"140 km SSE of Perryville, Alaska",earthquake,7.8,7.6835,0.1,26,reviewed,ak,ak
+2026-12-17T12:07:06.898Z,51.04,-176.512,10.2,4.1,ml,34,241,0.8,0.8,ak,aka2026yxjxho,2026-12-17T16:45:07.949Z,"93 km S of Adak, Alaska",earthquake,5.9,3.2713,0.1,25,reviewed,ak,ak
+2026-12-17T11:39:22.954Z,55.244,-158.392,5,3,ml,11,319,1,0.3,ak,aka2026yxizhx,2026-12-17T11:40:40.656Z,"88 km SSE of Perryville, Alaska",earthquake,44.1,,0.2,5,automatic,ak,ak
+2026-12-17T10:48:08.770Z,59.335,-152.985,83.6,2.5,ml,38,105,0.2,0.5,ak,aka2026yxhgxg,2026-12-17T10:50:12.526Z,"60 km W of Nanwalek, Alaska",earthquake,7.4,3.3935,0.2,15,automatic,ak,ak
+2026-12-17T10:26:24.235Z,57.89,-155.736,38.3,2.9,ml,49,289,0.2,1,ak,aka2026yxgnyr,2026-12-17T10:30:52.143Z,"84 km WNW of Karluk, Alaska",earthquake,18.7,3.467,0.5,33,automatic,ak,ak
+2026-12-17T10:25:11.042Z,53.7164,-161.1537,10,4.8,mb,83,163,1.752,1,us,us7000u6s0,2026-12-17T16:41:43.840Z,"167 km SSE of King Cove, Alaska",earthquake,7.08,1.884,0.051,116,reviewed,us,us
+2026-12-17T10:09:22.060Z,56.351,-155.322,65.1,2.8,ml,24,127,0.6,0.6,ak,aka2026yxfzgu,2026-12-17T10:11:02.748Z,"96 km SW of Akhiok, Alaska",earthquake,7.2,7.8597,0.1,7,automatic,ak,ak
+2026-12-17T09:27:56.952Z,-15.7773,-177.5108,418.973,4.7,mb,46,62,3.077,0.85,us,us7000u6rt,2026-12-17T09:45:52.040Z,"174 km SSE of Alo, Wallis and Futuna",earthquake,14.52,8.372,0.034,263,reviewed,us,us
+2026-12-17T08:49:56.694Z,32.3667,-104.6628,8.858,3.6,ml,41,74,0.305,0.48,us,us7000u6rn,2026-12-17T10:53:05.321Z,"34 km NW of Whites City, New Mexico",earthquake,3.25,8.549,0.06,36,reviewed,us,us
+2026-12-17T08:18:47.039Z,-52.726,25.7779,10,5,mb,36,102,20.649,0.59,us,us7000u6rk,2026-12-17T08:36:11.040Z,"south of Africa",earthquake,14.17,1.891,0.102,31,reviewed,us,us
+2026-12-17T07:45:01.383Z,61.811,-149.551,5,2.6,ml,46,58,0.3,0.6,ak,aka2026yxbecy,2026-12-17T07:47:12.163Z,"18 km WNW of Fishhook, Alaska",earthquake,2.2,,0.1,29,automatic,ak,ak
+2026-12-17T07:33:38.947Z,31.642,-104.382,6.0999,2.5,ml,23,73,0,0.2,tx,tx2026ytbeyv,2026-12-17T08:04:32.175Z,"59 km S of Whites City, New Mexico",earthquake,0.86050812543114,0.53357676796832,0.2,18,reviewed,tx,tx
+2026-12-17T06:51:14.550Z,-19.1166,-176.9054,320.875,4.2,mb,25,89,4.414,1.05,us,us7000u6ra,2026-12-17T07:27:00.040Z,"278 km WNW of Pangai, Tonga",earthquake,13.52,9.11,0.118,20,reviewed,us,us
+2026-12-17T06:29:44.280Z,17.782333333333,-66.1445,6.72,2.56,md,17,245,0.1856,0.25,pr,pr71541718,2026-12-17T06:51:52.120Z,"19 km S of Jobos, Puerto Rico",earthquake,0.65,0.65,0.15430936585869,9,reviewed,pr,pr
+2026-12-17T05:27:34.254Z,-19.212,-69.1299,117.373,4.3,mb,35,84,0.924,0.96,us,us7000u6r1,2026-12-17T06:45:08.040Z,"33 km ENE of Camiña, Chile",earthquake,5.83,6.264,0.102,27,reviewed,us,us
+2026-12-17T04:50:37.290Z,38.826332092285,-122.81283569336,2,2.66,md,63,26,0.003641,0.06,nc,nc75479351,2026-12-17T04:56:09.950Z,"7 km NW of The Geysers, CA",earthquake,0.12,0.189999998,0.13,78,automatic,nc,nc
+2026-12-17T04:20:36.860Z,59.546,-151.429,42.3,2.5,ml,56,138,0.3,0.7,ak,aka2026ywuiwk,2026-12-17T04:22:12.984Z,"12 km SSE of Homer, Alaska",earthquake,3.3,4.7312,0.1,19,automatic,ak,ak
+2026-12-17T04:19:50.460Z,37.541332244873,-118.80583190918,8.5500001907349,2.75,md,21,90,0.08983,0.09,nc,nc75479341,2026-12-17T18:01:18.568Z,"11 km WSW of Toms Place, CA",earthquake,0.35,1.32000005,0.25,31,automatic,nc,nc
+2026-12-17T03:06:09.289Z,-28.7328,-67.2459,141.72,4.3,mb,36,93,2.778,1.19,us,us7000u6qr,2026-12-17T03:21:07.040Z,"47 km WSW of Arauco, Argentina",earthquake,8.33,10.232,0.122,19,reviewed,us,us
+2026-12-16T23:36:59.391Z,59.4585,163.9458,10,4.9,mb,40,157,6.707,0.78,us,us7000u6nv,2026-12-17T00:06:25.040Z,"55 km ENE of Ossora, Russia",earthquake,13.33,1.921,0.051,122,reviewed,us,us
+2026-12-16T22:25:42.930Z,44.266833333333,-120.89666666667,-1.4,2.65,ml,25,85,0.1775,0.18,uw,uw714149842,2026-12-16T23:49:01.330Z,"6 km SW of Prineville, Oregon",explosion,0.48,31.61,0.098033355780894,15,reviewed,uw,uw
+2026-12-16T22:13:47.760Z,62.32,-150.863,68.1,3.3,ml,112,58,0.2,1.1,ak,aka2026ywicuz,2026-12-17T02:09:52.040Z,"20 km SSW of Petersville, Alaska",earthquake,2.2,3.0412,0.2,74,automatic,ak,ak
+2026-12-16T21:41:54.473Z,51.9427,178.2484,165.38,4.3,mb,65,164,0.164,0.6,us,us7000u6n2,2026-12-17T01:54:49.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,10.87,5.487,0.095,31,reviewed,us,us
+2026-12-16T21:33:25.930Z,19.103333333333,-66.487,19.99,3.09,md,10,315,0.7892,0.12,pr,pr71541713,2026-12-17T01:39:57.040Z,"71 km N of Tierras Nuevas Poniente, Puerto Rico",earthquake,0.76,12.81,0.14165090441413,7,reviewed,pr,pr
+2026-12-16T21:28:03.010Z,33.53883,-118.03383,10.93,2.5,ml,68,99,0.1418,0.25,ci,ci41591072,2026-12-17T01:35:06.040Z,"13 km SW of Newport Beach, CA",earthquake,0.25,0.54,0.14,22,reviewed,ci,ci
+2026-12-16T21:13:02.197Z,52.3539,178.2,146,5.7,mww,177,21,0.43,0.85,us,us7000u6me,2026-12-17T15:23:11.348Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,8.1,1.846,0.047,43,reviewed,us,us
+2026-12-16T21:05:28.205Z,59.5079,163.9544,10,4.6,mb,39,193,6.706,0.29,us,us7000u6md,2026-12-17T00:06:27.040Z,"58 km ENE of Ossora, Russia",earthquake,7.89,1.968,0.096,32,reviewed,us,us
+2026-12-16T21:00:57.760Z,18.526666666667,-66.165833333333,104.92,3.4,md,12,205,0.23,0.21,pr,pr71541693,2026-12-16T21:20:05.890Z,"8 km N of Levittown, Puerto Rico",earthquake,2.13,0.96,0.02561841515136,7,reviewed,pr,pr
