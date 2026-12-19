@@ -1,0 +1,44 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-12-19T19:28:57.656Z,-17.7595,-178.6238,585.767,4.2,mb,78,79,2.304,0.54,us,us7000u7b9,2026-12-19T19:48:04.040Z,"220 km E of Levuka, Fiji",earthquake,13.56,8.824,0.067,62,reviewed,us,us
+2026-12-19T18:44:32.409Z,60.3765,-140.0437,5,2.7,ml,23,119,0.651,1.11,us,us7000u7b5,2026-12-19T19:53:26.040Z,"94 km N of Yakutat, Alaska",earthquake,3.66,1.981,0.045,65,reviewed,us,us
+2026-12-19T18:29:59.491Z,-29.0162,-178.6966,213.822,4.5,mb,51,71,0.708,0.47,us,us7000u7b4,2026-12-19T18:56:55.040Z,"Kermadec Islands, New Zealand",earthquake,13.82,3.554,0.08,45,reviewed,us,us
+2026-12-19T17:31:46.660Z,33.8465,-118.48867,10.27,2.6,ml,108,100,0.1095,0.26,ci,ci41592392,2026-12-19T19:51:49.228Z,"8 km WSW of Manhattan Beach, CA",earthquake,0.24,0.45,0.24,26,reviewed,ci,ci
+2026-12-19T17:08:49.681Z,51.6404,176.6493,10,4.4,mb,88,120,1.234,0.72,us,us7000u7au,2026-12-19T19:07:48.748Z,"271 km ESE of Attu Station, Alaska",earthquake,10.89,1.895,0.062,75,reviewed,us,us
+2026-12-19T16:23:17.540Z,35.840831756592,-120.39150238037,6.2600002288818,3.82,mw,61,89,0.03218,0.09,nc,nc75480661,2026-12-19T19:55:58.667Z,"7 km SSE of Parkfield, CA",earthquake,0.15,0.25999999,,7,reviewed,nc,nc
+2026-12-19T15:56:20.596Z,59.78,-153.165,127.7,2.5,ml,54,137,0.2,0.7,ak,aka2026zbjomx,2026-12-19T15:59:51.999Z,"52 km E of Pedro Bay, Alaska",earthquake,4.6,2.4509,0.4,29,automatic,ak,ak
+2026-12-19T15:19:09.282Z,31.6598,-104.4024,10,2.7,ml,35,62,0.084,0.45,us,us7000u7aj,2026-12-19T17:22:06.040Z,"57 km S of Whites City, New Mexico",earthquake,1.32,1.972,0.06,36,reviewed,us,us
+2026-12-19T14:43:33.467Z,-18.1089,-177.9005,525.171,4.9,mb,57,81,3.071,0.89,us,us7000u7af,2026-12-19T15:00:51.040Z,"294 km E of Levuka, Fiji",earthquake,13.25,8.913,0.066,72,reviewed,us,us
+2026-12-19T14:39:20.993Z,-5.5269,147.0957,183.341,4.3,mb,42,120,3.471,0.96,us,us7000u7ae,2026-12-19T16:58:38.040Z,"132 km N of Lae, Papua New Guinea",earthquake,8.91,8.822,0.094,34,reviewed,us,us
+2026-12-19T14:38:21.762Z,-32.2451,-71.8391,35.453,4.2,mb,25,186,0.76,0.72,us,us7000u7ad,2026-12-19T16:47:37.040Z,"61 km WNW of La Ligua, Chile",earthquake,4.25,9.84,0.372,3,reviewed,us,us
+2026-12-19T14:13:58.751Z,36.46,70.8944,210.61,4.5,mb,124,31,2.242,0.81,us,us7000u7ac,2026-12-19T15:03:17.040Z,"45 km S of Jurm, Afghanistan",earthquake,7.71,6.49,0.051,115,reviewed,us,us
+2026-12-19T13:12:52.879Z,59.844,-138.665,5,2.6,ml,14,137,0.4,0.7,ak,aka2026zbednj,2026-12-19T13:15:12.370Z,"68 km ENE of Yakutat, Alaska",earthquake,9.5,,0.2,6,automatic,ak,ak
+2026-12-19T12:30:03.042Z,60.82,-149.825,33.8,2.5,ml,54,62,0.3,0.9,ak,aka2026zbcsgr,2026-12-19T12:33:52.038Z,"14 km SW of Hope, Alaska",earthquake,2.6,2.8169,0.2,36,automatic,ak,ak
+2026-12-19T12:16:53.573Z,19.7163,-155.8372,37.475,2.5,ml,22,153,0.031,0.24,us,us7000u79z,2026-12-19T13:39:00.040Z,"15 km E of Kalaoa, Hawaii",earthquake,1.83,4.501,0.055,43,reviewed,us,us
+2026-12-19T11:34:04.310Z,33.59633,-118.36133,1.9,2.57,ml,123,118,0.129,0.3,ci,ci41592224,2026-12-19T18:24:56.230Z,"17 km S of Rancho Palos Verdes, CA",earthquake,0.23,0.43,0.15,25,reviewed,ci,ci
+2026-12-19T10:45:18.836Z,58.419,-136.949,1.8,3.2,ml,33,141,0.6,1,ak,aka2026zazfoy,2026-12-19T13:16:27.040Z,"43 km NW of Elfin Cove, Alaska",earthquake,6.6,4.8476,0.2,21,automatic,ak,ak
+2026-12-19T10:34:09.090Z,34.29783,-118.68716,10.15,3.57,mlr,128,37,0.05423,0.270000011,ci,ci41592192,2026-12-19T19:43:20.244Z,"6 km ENE of Simi Valley, CA",earthquake,0.24,0.610000014,0.33,18,reviewed,ci,ci
+2026-12-19T10:32:47.175Z,59.229,-151.103,0.1,2.6,ml,35,160,0.5,0.9,ak,aka2026zayuse,2026-12-19T10:36:42.611Z,"41 km S of Halibut Cove, Alaska",earthquake,4.2,2.5298,0.3,19,automatic,ak,ak
+2026-12-19T10:08:23.702Z,59.61,-139.348,14.7,2.5,ml,14,200,0.1,0.7,ak,aka2026zaxzox,2026-12-19T10:10:32.769Z,"22 km ENE of Yakutat, Alaska",earthquake,11.6,3.4954,0.4,4,automatic,ak,ak
+2026-12-19T09:20:29.510Z,47.805333333333,-122.78883333333,22.28,2.47,ml,36,58,0.05314,0.19,uw,uw714150352,2026-12-19T19:05:45.877Z,"6 km ESE of Quilcene, Washington",earthquake,0.35,0.5,0.15482273310685,30,reviewed,uw,uw
+2026-12-19T09:05:15.590Z,19.12,-66.167333333333,25.14,3.01,md,18,255,0.8105,0.31,pr,pr71541838,2026-12-19T09:37:15.350Z,"72 km N of San Juan, Puerto Rico",earthquake,1.34,19.84,0.077111353785368,14,reviewed,pr,pr
+2026-12-19T09:04:16.617Z,56.834,-157.404,85,2.9,ml,37,162,0.4,0.6,ak,aka2026zavvyw,2026-12-19T09:10:12.209Z,"75 km S of Ugashik, Alaska",earthquake,14.1,4.9588,0.5,27,automatic,ak,ak
+2026-12-19T08:30:45.439Z,36.2756,26.6955,127.872,4.6,mb,195,50,0.819,0.62,us,us7000u79f,2026-12-19T09:24:16.040Z,"43 km SE of Astypálaia, Greece",earthquake,5.63,6.348,0.045,148,reviewed,us,us
+2026-12-19T08:22:59.141Z,-6.181,151.5398,10,4.5,mb,27,166,2.071,0.36,us,us7000u79d,2026-12-19T10:26:28.040Z,"170 km ESE of Kimbe, Papua New Guinea",earthquake,8.79,1.907,0.136,16,reviewed,us,us
+2026-12-19T06:16:59.489Z,35.2683,26.5693,10,4.4,mb,47,148,0.558,0.52,us,us7000u78k,2026-12-19T08:48:52.040Z,"29 km ENE of Palekastro, Greece",earthquake,5.85,1.889,0.085,40,reviewed,us,us
+2026-12-19T06:03:01.622Z,-5.059,130.4188,10,5.7,mww,72,36,7.767,0.62,us,us7000u78j,2026-12-19T08:11:41.802Z,"252 km SE of Masohi, Indonesia",earthquake,9.53,1.854,0.073,18,reviewed,us,us
+2026-12-19T05:42:53.637Z,13.9482,-91.7017,35,4.5,mb,87,200,1.866,0.69,us,us7000u78h,2026-12-19T08:12:42.040Z,"44 km SSE of Champerico, Guatemala",earthquake,7.91,1.982,0.039,194,reviewed,us,us
+2026-12-19T04:56:46.701Z,13.7809,-91.9133,35,5.5,mww,56,149,2.076,1.57,us,us7000u78e,2026-12-19T11:36:45.538Z,"56 km S of Champerico, Guatemala",earthquake,8.28,1.917,0.041,56,reviewed,us,us
+2026-12-19T04:12:31.922Z,13.8943,-91.8242,35,5.3,mww,60,159,1.985,1.55,us,us7000u78b,2026-12-19T13:51:19.497Z,"45 km SSE of Champerico, Guatemala",earthquake,5.76,1.796,0.047,44,reviewed,us,us
+2026-12-19T04:00:35.529Z,16.9002,95.6609,10,4.6,mb,32,99,3.25,0.52,us,us7000u789,2026-12-19T19:17:31.097Z,"16 km S of Nyaungdon, Burma (Myanmar)",earthquake,6.09,1.735,0.129,18,reviewed,us,us
+2026-12-19T03:40:34.238Z,50.195,177.321,5,3.6,ml,19,317,1.7,0.7,ak,aka2026zalarf,2026-12-19T14:18:12.025Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,9.7,0,0.1,12,reviewed,ak,ak
+2026-12-19T03:19:35.946Z,51.058,-176.418,12.8,4.2,ml,46,223,0.8,0.9,ak,aka2026zakizs,2026-12-19T14:12:12.873Z,"92 km S of Adak, Alaska",earthquake,4.3,2.3818,0.1,32,reviewed,ak,ak
+2026-12-18T23:22:59.820Z,62.042,-148.473,27.3,2.6,ml,62,42,0.2,0.8,ak,aka2026zaclxt,2026-12-18T23:26:22.831Z,"27 km N of Chickaloon, Alaska",earthquake,1.9,1.6865,0.2,36,automatic,ak,ak
+2026-12-18T23:21:32.707Z,34.9484,69.0005,10,4.9,mb,54,52,3.763,1.24,us,us7000u77a,2026-12-19T01:25:10.340Z,"17 km WSW of Charikar, Afghanistan",earthquake,8.99,1.839,0.073,59,reviewed,us,us
+2026-12-18T23:00:13.875Z,1.0695,-26.4298,10,5,mb,64,49,11.678,0.91,us,us7000u775,2026-12-18T23:32:12.040Z,"central Mid-Atlantic Ridge",earthquake,11.38,1.805,0.057,103,reviewed,us,us
+2026-12-18T22:38:17.823Z,-23.1934,-66.6654,202.816,5.1,mb,62,63,1.414,1.03,us,us7000u76t,2026-12-18T22:52:17.040Z,"100 km W of El Aguilar, Argentina",earthquake,8.33,5.558,0.042,181,reviewed,us,us
+2026-12-18T22:28:12.078Z,17.4092,145.9585,112.588,5.6,mb,98,58,2.169,1.18,us,us7000u76p,2026-12-19T16:38:27.186Z,"244 km N of Saipan, Northern Mariana Islands",earthquake,9.48,6.368,0.04,217,reviewed,us,us
+2026-12-18T22:11:23.794Z,14.553,-92.9272,86.06,5,mww,74,144,1.88,0.99,us,us7000u76d,2026-12-18T22:29:50.040Z,"57 km WSW of Puerto Madero, Mexico",earthquake,10,7.265,0.093,11,reviewed,us,us
+2026-12-18T22:05:27.314Z,13.9309,-93.2239,10,4.5,mb,35,221,2.562,0.65,us,us7000u76a,2026-12-19T01:04:44.040Z,"123 km SW of Puerto Madero, Mexico",earthquake,9.36,1.75,0.069,61,reviewed,us,us
+2026-12-18T20:57:35.090Z,38.1779,-117.8117,9.2165,3.16,ml,13,51,0.276,0.1064,nn,nn00928393,2026-12-19T16:32:01.467Z,"35 km SE of Mina, Nevada",earthquake,,2.539,0.22,11,reviewed,nn,nn
+2026-12-18T20:56:20.000Z,19.128333333333,-66.169666666667,26.53,3.23,md,10,278,0.8189,0.1,pr,pr71541813,2026-12-18T21:27:47.630Z,"73 km N of San Juan, Puerto Rico",earthquake,0.73,9.57,0.093855206812745,9,reviewed,pr,pr
+2026-12-18T20:02:02.834Z,-7.3562,105.42,18.312,4.6,mb,106,129,3.085,0.65,us,us7000u75j,2026-12-19T16:01:18.040Z,"117 km SSW of Labuan, Indonesia",earthquake,12.07,4.008,0.076,61,reviewed,us,us
