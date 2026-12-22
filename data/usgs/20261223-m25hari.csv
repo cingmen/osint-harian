@@ -1,0 +1,31 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-12-22T21:07:11.791Z,61.627,-150.029,54.9,3.2,ml,104,42,0.4,0.8,ak,aka2026zhiamk,2026-12-22T21:20:15.839Z,"11 km W of Houston, Alaska",earthquake,2,2.8882,0.1,61,automatic,ak,ak
+2026-12-22T20:39:53.449Z,42.4938,-126.3616,10,4.2,mb,43,197,1.501,0.82,us,us7000u7y9,2026-12-22T21:40:08.362Z,"155 km W of Port Orford, Oregon",earthquake,6.3,1.78,0.235,5,reviewed,us,us
+2026-12-22T20:21:08.767Z,-17.2391,-172.1082,10,5.2,mb,66,55,2.761,0.54,us,us7000u7y7,2026-12-22T20:42:01.040Z,"229 km SE of Hihifo, Tonga",earthquake,8.83,1.863,0.077,55,reviewed,us,us
+2026-12-22T19:56:35.810Z,37.795833587646,-121.94933319092,7.7399997711182,2.65,md,67,49,0.01736,0.1,nc,nc75482091,2026-12-22T21:34:17.996Z,"3 km NE of San Ramon, CA",earthquake,0.14,0.25999999,0.13,68,automatic,nc,nc
+2026-12-22T19:55:01.062Z,3.902,-78.6952,10,4.7,mb,42,128,2.596,0.81,us,us7000u7y1,2026-12-22T21:02:34.040Z,"152 km WSW of Santa Genoveva de Docordó, Colombia",earthquake,7.51,1.907,0.089,38,reviewed,us,us
+2026-12-22T17:43:31.332Z,64.6137,-17.7905,10,5.4,mww,167,45,1.526,0.96,us,us7000u7xj,2026-12-22T19:50:56.648Z,"120 km S of Akureyri, Iceland",earthquake,7.16,1.851,0.05,38,reviewed,us,us
+2026-12-22T16:37:59.594Z,-1.3491,67.6018,10,4.6,mb,47,68,5.694,0.67,us,us7000u7x8,2026-12-22T17:25:50.040Z,"Carlsberg Ridge",earthquake,10.12,1.888,0.09,37,reviewed,us,us
+2026-12-22T16:32:35.699Z,37.0406,-3.8537,7.412,4.8,mb,156,67,2.531,0.8,us,us7000u7x6,2026-12-22T21:15:46.027Z,"2 km WNW of Agrón, Spain",earthquake,6,3.549,0.046,150,reviewed,us,us
+2026-12-22T15:08:05.723Z,54.807,-157.387,5,3,ml,8,328,1.6,0.8,ak,aka2026zgwbbz,2026-12-22T16:27:28.040Z,"165 km SE of Perryville, Alaska",earthquake,176.4,,0.2,5,automatic,ak,ak
+2026-12-22T15:00:29.682Z,-6.5535,149.3026,68.056,4.5,mb,31,115,3.539,0.99,us,us7000u7w9,2026-12-22T15:53:56.040Z,"46 km SW of Kandrian, Papua New Guinea",earthquake,6.65,7.189,0.104,27,reviewed,us,us
+2026-12-22T14:26:53.778Z,60.108,-152.927,128.8,4.1,ml,200,61,0,1,ak,aka2026zgurkd,2026-12-22T19:10:43.306Z,"68 km WNW of Happy Valley, Alaska",earthquake,2.3,1.3161,0.2,127,reviewed,ak,ak
+2026-12-22T12:58:27.010Z,40.693500518799,-124.55833435059,22.530000686646,3.35,ml,64,223,0.2751,0.21,nc,nc75482006,2026-12-22T20:35:10.952Z,"28 km WNW of Ferndale, CA",earthquake,0.99,1.69000006,0.124,8,automatic,nc,nc
+2026-12-22T12:48:21.255Z,-7.5189,120.9106,10,4.4,mb,19,167,2.743,1.05,us,us7000u7vv,2026-12-22T13:46:49.040Z,"130 km NNE of Ruteng, Indonesia",earthquake,13.3,1.927,0.162,11,reviewed,us,us
+2026-12-22T11:33:18.465Z,55.5117,165.4691,10,4.5,mb,58,131,5.146,0.49,us,us7000u7vj,2026-12-22T12:37:00.040Z,"203 km ESE of Ust’-Kamchatsk Staryy, Russia",earthquake,12.44,1.894,0.07,59,reviewed,us,us
+2026-12-22T10:18:13.292Z,55.512,-159.387,55.3,3.7,ml,69,190,0.5,0.7,ak,aka2026zgmjqz,2026-12-22T12:39:13.446Z,"43 km S of Ivanof Bay, Alaska",earthquake,10.5,5.9013,0.2,47,reviewed,ak,ak
+2026-12-22T09:36:23.360Z,34.03483,-117.59783,3.63,2.96,ml,155,17,0.008029,0.22,ci,ci41593248,2026-12-22T19:53:14.345Z,"3 km SE of Ontario, CA",earthquake,0.1,0.21,0.17,285,reviewed,ci,ci
+2026-12-22T09:30:13.456Z,-6.0516,104.4741,30.82,5,mb,85,54,4.533,1.1,us,us7000u7v7,2026-12-22T09:57:49.040Z,"111 km SW of Bandar Lampung, Indonesia",earthquake,9.06,3.962,0.085,76,reviewed,us,us
+2026-12-22T09:13:13.443Z,-44.2958,168.2416,10,3.9,mwr,29,86,0.438,0.63,us,us7000u7v5,2026-12-22T12:57:01.040Z,"83 km NNW of Arthurs Point, New Zealand",earthquake,2.76,1.937,0.057,30,reviewed,us,us
+2026-12-22T07:49:36.775Z,63.091,-150.531,123.4,2.7,ml,65,84,0.6,0.6,ak,aka2026zghkyd,2026-12-22T07:53:22.808Z,"67 km N of Petersville, Alaska",earthquake,3.1,2.4821,0.3,42,automatic,ak,ak
+2026-12-22T06:14:53.174Z,51.153,-176.3839,36.086,4.3,mb,57,193,0.753,0.87,us,us7000u7un,2026-12-22T12:35:59.399Z,"82 km SSE of Adak, Alaska",earthquake,7.89,5.576,0.07,58,reviewed,us,us
+2026-12-22T05:42:50.246Z,-38.9123,-73.5616,34.867,4.9,mb,43,139,0.177,0.99,us,us7000u7uc,2026-12-22T06:15:37.040Z,"41 km WSW of Carahue, Chile",earthquake,5.38,5.222,0.101,31,reviewed,us,us
+2026-12-22T04:39:42.814Z,-20.6323,-69.5121,57.194,3.4,ml,10,117,0.409,0.65,us,us7000u7u6,2026-12-22T19:13:02.087Z,"36 km SSE of La Tirana, Chile",earthquake,3.58,5.274,0.077,22,reviewed,us,us
+2026-12-22T03:46:50.062Z,-18.7536,-173.463,10,4.7,mb,25,124,5.082,1.11,us,us7000u7u1,2026-12-22T04:03:52.040Z,"56 km ESE of Neiafu, Tonga",earthquake,15.44,1.919,0.12,21,reviewed,us,us
+2026-12-22T02:20:41.181Z,-38.8972,-73.7341,32.091,4.5,mb,23,172,0.285,0.69,us,us7000u7tr,2026-12-22T04:28:04.040Z,"53 km WSW of Carahue, Chile",earthquake,5.85,7.219,0.191,8,reviewed,us,us
+2026-12-22T02:04:29.260Z,19.075000762939,-155.44316101074,34.430000305176,2.49,md,40,191,0.08197,0.200000003,hv,hv75087882,2026-12-22T02:32:32.040Z,"14 km E of Naalehu, Hawaii",earthquake,0.64,0.810000002,0.17329956811855,10,automatic,hv,hv
+2026-12-22T01:23:27.350Z,51.778333333333,-178.89233333333,5.96,2.49,ml,10,245,0.02224,0.12,av,av94560753,2026-12-22T21:18:11.820Z,"156 km W of Adak, Alaska",earthquake,0.7,0.4,0.2575993834268,10,reviewed,av,av
+2026-12-22T01:16:19.029Z,51.8132,160.2466,23.278,4.9,mb,65,133,2.027,1.31,us,us7000u7tf,2026-12-22T01:30:32.040Z,"176 km SE of Vilyuchinsk, Russia",earthquake,10.85,5.676,0.065,75,reviewed,us,us
+2026-12-22T00:20:17.450Z,55.372,-159.26,3.7,2.7,ml,13,241,0.7,0.4,ak,aka2026zfsliz,2026-12-22T00:21:31.564Z,"60 km S of Perryville, Alaska",earthquake,10.1,6.4946,0.3,4,automatic,ak,ak
+2026-12-21T23:25:50.820Z,18.131666666667,-67.17,66.36,2.56,md,10,214,0.08829,0.13,pr,pr71542028,2026-12-21T23:37:30.250Z,"4 km W of Hormigueros, Puerto Rico",earthquake,0.77,0.78,0.036967074510569,8,reviewed,pr,pr
+2026-12-21T21:44:06.257Z,50.898,-176.356,12.2,3.1,ml,18,288,1,0.3,ak,aka2026zfnfvl,2026-12-21T22:15:56.936Z,"110 km S of Adak, Alaska",earthquake,10.3,7.5262,0.1,13,reviewed,ak,ak
