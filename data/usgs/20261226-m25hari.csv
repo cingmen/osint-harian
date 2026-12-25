@@ -1,0 +1,49 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-12-25T20:19:18.161Z,-6.5345,130.3128,51.721,4.3,mb,29,74,6.321,0.66,us,us7000u8je,2026-12-25T20:58:05.040Z,"288 km WSW of Tual, Indonesia",earthquake,11.86,8.462,0.122,19,reviewed,us,us
+2026-12-25T19:59:57.530Z,19.481832504273,-155.78067016602,-2.420000076294,2.52,ml,34,73,0.07685,0.310000002,hv,hv75089382,2026-12-25T20:03:29.200Z,"9 km ENE of Honaunau-Napoopoo, Hawaii",earthquake,0.45,0.280000001,0.18,3,automatic,hv,hv
+2026-12-25T19:29:48.651Z,63.462,-147.755,5,2.7,ml,64,36,0.4,0.7,ak,aka2026zmsvtl,2026-12-25T20:52:33.040Z,"60 km E of Cantwell, Alaska",earthquake,1.9,,0.2,45,automatic,ak,ak
+2026-12-25T19:23:43.912Z,-23.2388,-66.614,205.525,4.1,mb,48,61,1.469,1.35,us,us7000u8j3,2026-12-25T20:44:34.040Z,"95 km W of El Aguilar, Argentina",earthquake,9.34,8.185,0.107,24,reviewed,us,us
+2026-12-25T19:15:47.080Z,19.406833333333,-65.516333333333,41.91,3.42,md,10,324,1.297,0.13,pr,pr71542213,2026-12-25T19:39:59.500Z,"113 km NNE of Vieques, Puerto Rico",earthquake,1.77,9.42,0.058705026742731,3,reviewed,pr,pr
+2026-12-25T18:43:51.690Z,18.5965,-64.758666666667,96.8,2.74,md,12,240,0.2191,0.18,pr,pr71542193,2026-12-25T20:30:41.040Z,"29 km N of Cruz Bay, U.S. Virgin Islands",earthquake,3.76,0.91,0.0086880731417749,2,reviewed,pr,pr
+2026-12-25T18:16:33.730Z,19.6326,-63.6555,48,3.96,md,22,318,1.5525,0.24,pr,pr2026359000,2026-12-25T20:28:06.040Z,"168 km NNW of The Valley, Anguilla",earthquake,2.88,16.57,0.16,18,reviewed,pr,pr
+2026-12-25T17:51:28.311Z,66.665,-173.671,16.8,4,ml,17,269,3.6,0.9,ak,aka2026zmppqc,2026-12-25T21:03:29.021Z,"157 km NW of Lorino, Russia",earthquake,23.5,16.0138,0.2,7,reviewed,ak,ak
+2026-12-25T17:42:06.325Z,31.9531,-103.3409,5,2.5,ml,26,76,0.226,0.43,us,us7000u8iv,2026-12-25T18:59:32.040Z,"22 km SW of Jal, New Mexico",earthquake,1.16,1.091,0.059,38,reviewed,us,us
+2026-12-25T17:13:30.306Z,60.751,-151.545,76.9,2.6,ml,91,47,0.2,0.7,ak,aka2026zmogqn,2026-12-25T18:51:59.040Z,"15 km WNW of Nikiski, Alaska",earthquake,2.4,1.9519,0.2,49,automatic,ak,ak
+2026-12-25T17:00:22.378Z,61.549,-149.667,27.9,2.7,ml,88,50,0.4,0.9,ak,aka2026zmnweh,2026-12-25T18:44:23.040Z,"5 km NW of Knik-Fairview, Alaska",earthquake,2,1.8511,0.1,57,automatic,ak,ak
+2026-12-25T16:53:39.800Z,37.796165466309,-121.95016479492,8.5699996948242,2.91,md,70,43,0.01809,0.12,nc,nc75484056,2026-12-25T21:42:56.040Z,"3 km NE of San Ramon, CA",earthquake,0.14,0.310000002,0.13,82,automatic,nc,nc
+2026-12-25T16:53:01.333Z,59.621,-138.901,1,2.7,ml,41,116,0.3,0.9,ak,aka2026zmnpwe,2026-12-25T21:36:24.040Z,"47 km E of Yakutat, Alaska",earthquake,6.2,3.017,0.1,20,automatic,ak,ak
+2026-12-25T16:26:57.567Z,59.56,-138.97,0.1,2.7,ml,36,140,0.2,0.8,ak,aka2026zmmtgr,2026-12-25T16:31:22.806Z,"42 km E of Yakutat, Alaska",earthquake,7.3,3.4694,0.2,26,automatic,ak,ak
+2026-12-25T16:25:41.870Z,19.344333648682,-155.12266540527,2.9800000190735,3,ml,52,113,0.0404,0.25999999,hv,hv75089337,2026-12-25T21:27:55.040Z,"13 km S of Fern Forest, Hawaii",earthquake,0.34,0.730000019,0.3,42,automatic,hv,hv
+2026-12-25T16:22:26.040Z,37.816501617432,-122.07033538818,1.3799999952316,3.46,md,45,59,0.005794,0.57,nc,nc75484086,2026-12-25T21:33:39.764Z,"5 km SW of Alamo, CA",earthquake,0.69,1.08000004,0.1,50,automatic,nc,nc
+2026-12-25T16:18:38.342Z,51.8627,177.2574,10,3.4,ml,12,331,0.783,0.47,us,us7000u8jm,2026-12-25T21:25:12.040Z,"298 km ESE of Attu Station, Alaska",earthquake,5.42,1.979,0.105,12,reviewed,us,us
+2026-12-25T16:08:38.057Z,51.6193,177.192,10,3.6,ml,16,326,0.89,0.41,us,us7000u8jl,2026-12-25T21:19:01.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,6.9,1.982,0.091,16,reviewed,us,us
+2026-12-25T15:57:04.284Z,59.544,-138.994,11,3.7,ml,110,116,0.2,0.9,ak,aka2026zmltiz,2026-12-25T21:11:52.920Z,"41 km E of Yakutat, Alaska",earthquake,3.8,2.3425,0.2,62,reviewed,ak,ak
+2026-12-25T15:53:11.614Z,45.5967,27.1296,10,4,mb,25,72,1.458,0.98,us,us7000u8ib,2026-12-25T21:01:21.040Z,"3 km N of Gugeşti, Romania",earthquake,6.96,1.972,0.184,8,reviewed,us,us
+2026-12-25T15:47:34.000Z,59.6,-139.1,8,4.1,ml,4,71,0.01616968,0.01,at,attqlyja,2026-12-25T15:59:05.361Z,"35 km E of Yakutat, Alaska",earthquake,,,,4,automatic,at,at
+2026-12-25T15:46:36.805Z,59.526,-139.073,5,4,ml,144,112,1.6,0.9,ak,aka2026zmlkgb,2026-12-25T17:53:43.597Z,"37 km E of Yakutat, Alaska",earthquake,3.4,0,0.2,85,reviewed,ak,ak
+2026-12-25T15:22:38.472Z,56.292,-156.582,16.3,2.6,ml,11,238,1,0.3,ak,aka2026zmkple,2026-12-25T15:24:02.555Z,"112 km E of Chignik, Alaska",earthquake,12.1,11.8576,0.2,5,automatic,ak,ak
+2026-12-25T15:18:16.354Z,13.787,-93.2365,10,4.9,mb,40,215,2.698,0.98,us,us7000u8i2,2026-12-25T15:48:57.040Z,"135 km SW of Puerto Madero, Mexico",earthquake,8.19,1.816,0.042,176,reviewed,us,us
+2026-12-25T14:46:42.817Z,39.5516,73.1362,10,4.5,mb,26,136,0.955,1.25,us,us7000u8hq,2026-12-25T20:47:57.040Z,"74 km E of Kyzyl-Eshme, Kyrgyzstan",earthquake,5.75,1.937,0.127,18,reviewed,us,us
+2026-12-25T14:21:04.987Z,57.634,-150.989,12.3,2.7,ml,26,223,0.9,0.4,ak,aka2026zmioau,2026-12-25T20:15:19.040Z,"77 km E of Chiniak, Alaska",earthquake,21.7,8.3659,0.2,17,automatic,ak,ak
+2026-12-25T13:15:57.724Z,51.8877,177.3627,10,3.4,ml,13,330,0.715,0.38,us,us7000u8jk,2026-12-25T21:12:27.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,7.38,1.982,0.097,14,reviewed,us,us
+2026-12-25T12:02:44.613Z,53.855,-153.619,20,3.4,ml,28,279,2.3,0.7,ak,aka2026zmdyjy,2026-12-25T20:50:31.242Z,"south of Alaska",earthquake,6.9,0,0.1,21,reviewed,ak,ak
+2026-12-25T11:45:56.417Z,-56.0527,-27.7758,114.591,5,mb,45,86,5.299,0.91,us,us7000u8gw,2026-12-25T12:05:29.040Z,"South Sandwich Islands region",earthquake,12.9,7.995,0.078,53,reviewed,us,us
+2026-12-25T10:48:00.641Z,32.3577,-104.6614,3.635,3.2,mb_lg,34,73,0.299,0.4,us,us7000u8gl,2026-12-25T11:01:32.040Z,"33 km NW of Whites City, New Mexico",earthquake,2.88,5.695,0.079,118,reviewed,us,us
+2026-12-25T10:01:50.598Z,54.849,-160.029,1.4,3,ml,36,225,1.1,0.6,ak,aka2026zlzxlu,2026-12-25T20:47:20.569Z,"62 km SSE of Sand Point, Alaska",earthquake,5.9,2.6932,0.2,26,reviewed,ak,ak
+2026-12-25T09:16:36.739Z,-8.9773,158.1527,10,5.1,mww,48,74,1.833,0.71,us,us7000u8fv,2026-12-25T09:33:16.040Z,"173 km ESE of Gizo, Solomon Islands",earthquake,11.79,1.882,0.089,12,reviewed,us,us
+2026-12-25T08:41:53.185Z,54.586,-160.224,6,3.2,ml,35,211,1.1,0.7,ak,aka2026zlxfyq,2026-12-25T10:04:19.691Z,"85 km SSE of Sand Point, Alaska",earthquake,5.1,2.7322,0.2,27,reviewed,ak,ak
+2026-12-25T08:26:37.205Z,25.7479,124.7601,10,4.4,mb,34,97,1.445,0.96,us,us7000u8fm,2026-12-25T09:09:04.040Z,"117 km NNW of Hirara, Japan",earthquake,7.29,1.905,0.11,24,reviewed,us,us
+2026-12-25T08:24:00.158Z,51.617,-173.739,32.2,3.4,ml,20,289,0.7,0.5,ak,aka2026zlwqil,2026-12-25T10:02:58.711Z,"71 km SSE of Atka, Alaska",earthquake,9.9,13.5855,0.1,16,reviewed,ak,ak
+2026-12-25T07:12:20.770Z,59.808,-152.574,105.6,4,ml,221,75,0.3,0.9,ak,aka2026zlughb,2026-12-25T10:03:18.023Z,"41 km W of Anchor Point, Alaska",earthquake,2.2,1.1151,0.2,139,automatic,ak,ak
+2026-12-25T05:40:33.630Z,17.960333333333,-66.845166666667,11.8,2.59,md,11,196,0.0356,0.17,pr,pr71542148,2026-12-25T06:09:06.740Z,"4 km SW of Indios, Puerto Rico",earthquake,0.53,0.56,0.14860049500787,8,reviewed,pr,pr
+2026-12-25T05:39:21.580Z,17.942833333333,-66.839166666667,14.56,2.54,md,11,178,0.04983,0.31,pr,pr71542143,2026-12-25T06:08:18.810Z,"6 km SSW of Indios, Puerto Rico",earthquake,0.9,1.32,0.032187387784621,7,reviewed,pr,pr
+2026-12-25T05:18:07.260Z,17.9585,-66.873,14.58,3.02,md,17,172,0.01751,0.29,pr,pr71542128,2026-12-25T05:39:40.320Z,"2 km SE of Maria Antonia, Puerto Rico",earthquake,0.55,0.71,0.13574213864603,10,reviewed,pr,pr
+2026-12-25T05:06:22.330Z,18.169833333333,-66.474666666667,55.1,2.67,md,14,106,0.1371,0.23,pr,pr71542118,2026-12-25T05:39:34.280Z,"5 km NNE of Villalba, Puerto Rico",earthquake,0.97,0.86,0.047789512826111,11,reviewed,pr,pr
+2026-12-25T05:03:30.019Z,51.44,176.878,1.2,4.3,ml,31,330,1.1,0.7,ak,aka2026zlpyqj,2026-12-25T09:56:10.596Z,"297 km ESE of Attu Station, Alaska",earthquake,20,3.9469,0.1,25,reviewed,ak,ak
+2026-12-25T04:33:15.640Z,40.511001586914,-124.6506652832,23.729999542236,2.67,md,19,262,0.3237,0.08,nc,nc75483821,2026-12-25T04:34:50.378Z,"33 km WSW of Ferndale, CA",earthquake,2.03,3.38000011,0.26,9,automatic,nc,nc
+2026-12-25T03:54:25.430Z,36.40633392334,-120.96099853516,9.8400001525879,3.59,mw,82,35,0.08608,0.22,nc,nc75483806,2026-12-25T17:52:33.313Z,"21 km SE of Pinnacles, CA",earthquake,0.28,0.810000002,,5,reviewed,nc,nc
+2026-12-25T03:29:13.181Z,-21.6658,-66.6767,236.364,4.5,mb,31,111,1.89,0.88,us,us7000u8ep,2026-12-25T04:15:01.040Z,"93 km SSW of Atocha, Bolivia",earthquake,6.92,9.275,0.15,13,reviewed,us,us
+2026-12-25T03:28:22.400Z,51.572,-175.965,48.2,3,ml,21,220,0.4,0.4,ak,aka2026zlmuda,2026-12-25T20:45:28.857Z,"57 km SE of Adak, Alaska",earthquake,18.8,11.2387,0.1,17,reviewed,ak,ak
+2026-12-25T02:47:09.136Z,-27.0567,26.5181,10,4.8,mb,39,53,1.912,0.77,us,us7000u8ek,2026-12-25T11:36:18.911Z,"17 km WSW of Orkney, South Africa",earthquake,3.71,1.854,0.103,29,reviewed,us,us
+2026-12-25T01:45:45.570Z,18.941666666667,-66.988666666667,21.25,3,md,14,292,0.4857,0.28,pr,pr71542103,2026-12-25T03:01:06.511Z,"48 km N of Isabela, Puerto Rico",earthquake,1.23,18.81,0.065457534323875,11,reviewed,pr,pr
+2026-12-24T23:00:23.005Z,35.4465,139.4503,106.938,4.8,mb,43,133,1.485,0.45,us,us7000u8dl,2026-12-25T13:57:14.809Z,"2 km S of Yamato, Japan",earthquake,9.01,6.796,0.079,49,reviewed,us,us
